@@ -23,3 +23,7 @@ The other robots in `animality/guests/` and all robots in `mechanism/robots/` we
 - mp4-muxer 5.2.2 by Vanilagy, MIT; its text is in `web/mp4.js`
 - esbuild, MIT, for building
 - Archivo, the typeface, SIL Open Font License 1.1
+
+## The film in the release
+
+Its music is "Stomps Energy Background", licensed from Envato for this film. The licence of this repository does not cover it.

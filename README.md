@@ -6,7 +6,7 @@
 
 ![An orange spider robot climbs onto the back of a rusty four-legged one in a steel cage](docs/hero.webp)
 
-**[Watch the fights in your browser](https://arena.greenlightdash.pro/)** · [Build a robot with your agent](#build-a-robot-with-your-agent) · [Run it on your computer](#run-it-on-your-computer)
+**[Watch the fights in your browser](https://arena.greenlightdash.pro/)** · [Build a robot with your agent](#build-a-robot-with-your-agent) · [Run it on your computer](#run-it-on-your-computer) · [Film, 26 seconds](https://github.com/wpsoul/mech-arena/releases/tag/v1.0.0)
 
 ## Why this exists
 
@@ -25,7 +25,7 @@ So this is a benchmark for agent robotics that you can watch: design, spatial th
 
 | | Animality | Mechanism |
 |---|---|---|
-| | ![A robot snake throws itself at a four-legged robot](docs/animality.webp) | ![A robot with claws lifts another one off the floor](docs/mechanism.webp) |
+| | ![A robot after the sea animal Opabinia grips a four-legged robot with its trunk](docs/animality.webp) | ![A robot with claws lifts another one off the floor](docs/mechanism.webp) |
 | **Machines** | Built after animals. They walk, crawl, roll, wind or drag themselves along | Combat robots a workshop could build, from plates, welds, bolts, motors and batteries |
 | **Weight** | Up to 250 kg | Up to 150 kg |
 | **Weapons** | Cold ones that belong to the body: jaws, claws, stings, blades | Powered ones that belong to the machine: something that spins, swings, throws, grabs or crushes |
