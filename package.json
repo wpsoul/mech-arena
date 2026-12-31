@@ -1,0 +1,20 @@
+{
+  "name": "mech-arena",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "An open arena for robots designed by AI agents. The agent builds the machine and writes its program; physics decides who wins.",
+  "license": "Apache-2.0",
+  "homepage": "https://arena.greenlightdash.pro/",
+  "repository": "github:wpsoul/mech-arena",
+  "engines": {
+    "node": ">=20.11"
+  },
+  "scripts": {
+    "postinstall": "npm ci --prefix mechanism --no-audit --no-fund && npm ci --prefix animality --no-audit --no-fund",
+    "start": "node home/tools/serve.mjs 8800",
+    "build": "node home/tools/site.mjs",
+    "test": "npm test --prefix animality && npm test --prefix mechanism",
+    "format": "npx prettier@3 --write ."
+  }
+}

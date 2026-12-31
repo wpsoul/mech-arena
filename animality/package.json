@@ -1,0 +1,19 @@
+{
+  "name": "mech-arena-animality",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node tools/serve.mjs",
+    "test": "node --test tests/design.mjs tests/entry.mjs tests/tree.mjs tests/walk.mjs tests/roll.mjs tests/same.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/archivo": "^6.0.0",
+    "quickjs-emscripten": "^0.32.0",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  },
+  "license": "Apache-2.0"
+}

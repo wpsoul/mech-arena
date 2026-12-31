@@ -1,0 +1,1357 @@
+{
+ "spec": "mech-arena/1",
+ "name": "Orbital Scythe",
+ "agent": "Claude Sonnet",
+ "idea": "Invertible welded steel hull pushing a 300 mm horizontal S7 ring disc between two one-piece fork decks.",
+ "color": "#e8a317",
+ "parts": [
+  {
+   "id": "disc",
+   "kind": "plate",
+   "material": "s7",
+   "thickness": 24,
+   "plane": "xy",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "outline": [
+    [
+     271.3,
+     -19.0
+    ],
+    [
+     300.0,
+     0.0
+    ],
+    [
+     299.3,
+     20.9
+    ],
+    [
+     294.3,
+     46.6
+    ],
+    [
+     285.5,
+     65.9
+    ],
+    [
+     270.1,
+     87.8
+    ],
+    [
+     242.4,
+     123.5
+    ],
+    [
+     220.1,
+     159.9
+    ],
+    [
+     174.8,
+     208.4
+    ],
+    [
+     119.2,
+     244.5
+    ],
+    [
+     56.6,
+     266.1
+    ],
+    [
+     -9.5,
+     271.8
+    ],
+    [
+     -75.0,
+     261.5
+    ],
+    [
+     -136.0,
+     235.6
+    ],
+    [
+     -188.9,
+     195.7
+    ],
+    [
+     -230.7,
+     144.1
+    ],
+    [
+     -258.7,
+     84.1
+    ],
+    [
+     -271.3,
+     19.0
+    ],
+    [
+     -271.3,
+     19.0
+    ],
+    [
+     -300.0,
+     0.0
+    ],
+    [
+     -299.3,
+     -20.9
+    ],
+    [
+     -294.3,
+     -46.6
+    ],
+    [
+     -285.5,
+     -65.9
+    ],
+    [
+     -270.1,
+     -87.8
+    ],
+    [
+     -242.4,
+     -123.5
+    ],
+    [
+     -220.1,
+     -159.9
+    ],
+    [
+     -174.8,
+     -208.4
+    ],
+    [
+     -119.2,
+     -244.5
+    ],
+    [
+     -56.6,
+     -266.1
+    ],
+    [
+     9.5,
+     -271.8
+    ],
+    [
+     75.0,
+     -261.5
+    ],
+    [
+     136.0,
+     -235.6
+    ],
+    [
+     188.9,
+     -195.7
+    ],
+    [
+     230.7,
+     -144.1
+    ],
+    [
+     258.7,
+     -84.1
+    ],
+    [
+     271.3,
+     -19.0
+    ]
+   ],
+   "holes": [
+    {
+     "outline": [
+      [
+       208.4,
+       44.0
+      ],
+      [
+       188.9,
+       98.5
+      ],
+      [
+       155.4,
+       145.7
+      ],
+      [
+       110.4,
+       182.1
+      ],
+      [
+       57.3,
+       205.1
+      ],
+      [
+       0.0,
+       213.0
+      ],
+      [
+       -57.3,
+       205.1
+      ],
+      [
+       -110.4,
+       182.1
+      ],
+      [
+       -155.4,
+       145.7
+      ],
+      [
+       -188.9,
+       98.5
+      ],
+      [
+       -208.4,
+       44.0
+      ],
+      [
+       -58.2,
+       44.0
+      ],
+      [
+       -32.5,
+       65.3
+      ],
+      [
+       0.0,
+       73.0
+      ],
+      [
+       32.5,
+       65.3
+      ],
+      [
+       58.2,
+       44.0
+      ]
+     ]
+    },
+    {
+     "outline": [
+      [
+       -208.4,
+       -44.0
+      ],
+      [
+       -188.9,
+       -98.5
+      ],
+      [
+       -155.4,
+       -145.7
+      ],
+      [
+       -110.4,
+       -182.1
+      ],
+      [
+       -57.3,
+       -205.1
+      ],
+      [
+       -0.0,
+       -213.0
+      ],
+      [
+       57.3,
+       -205.1
+      ],
+      [
+       110.4,
+       -182.1
+      ],
+      [
+       155.4,
+       -145.7
+      ],
+      [
+       188.9,
+       -98.5
+      ],
+      [
+       208.4,
+       -44.0
+      ],
+      [
+       58.2,
+       -44.0
+      ],
+      [
+       32.5,
+       -65.3
+      ],
+      [
+       -0.0,
+       -73.0
+      ],
+      [
+       -32.5,
+       -65.3
+      ],
+      [
+       -58.2,
+       -44.0
+      ]
+     ]
+    },
+    {
+     "at": [
+      0,
+      0
+     ],
+     "d": 65
+    }
+   ],
+   "color": "#d8d8d8"
+  },
+  {
+   "id": "deckT",
+   "kind": "plate",
+   "material": "ar500",
+   "thickness": 4,
+   "plane": "xy",
+   "at": [
+    0,
+    0,
+    72
+   ],
+   "outline": [
+    [
+     -830,
+     -203
+    ],
+    [
+     -260,
+     -203
+    ],
+    [
+     -260,
+     -155
+    ],
+    [
+     48,
+     -65
+    ],
+    [
+     48,
+     65
+    ],
+    [
+     -260,
+     155
+    ],
+    [
+     -260,
+     203
+    ],
+    [
+     -830,
+     203
+    ]
+   ],
+   "color": "#e8a317"
+  },
+  {
+   "id": "deckB",
+   "kind": "plate",
+   "material": "ar500",
+   "thickness": 4,
+   "plane": "xy",
+   "at": [
+    0,
+    0,
+    -72
+   ],
+   "outline": [
+    [
+     -830,
+     -203
+    ],
+    [
+     -260,
+     -203
+    ],
+    [
+     -260,
+     -155
+    ],
+    [
+     48,
+     -65
+    ],
+    [
+     48,
+     65
+    ],
+    [
+     -260,
+     155
+    ],
+    [
+     -260,
+     203
+    ],
+    [
+     -830,
+     203
+    ]
+   ],
+   "color": "#e8a317"
+  },
+  {
+   "id": "wallL",
+   "kind": "plate",
+   "material": "4130",
+   "thickness": 6,
+   "plane": "xz",
+   "at": [
+    0,
+    200,
+    0
+   ],
+   "outline": [
+    [
+     -824,
+     -70
+    ],
+    [
+     -260,
+     -70
+    ],
+    [
+     -260,
+     70
+    ],
+    [
+     -824,
+     70
+    ]
+   ],
+   "holes": [
+    {
+     "at": [
+      -500,
+      0
+     ],
+     "d": 80
+    },
+    {
+     "at": [
+      -630,
+      25
+     ],
+     "d": 60
+    }
+   ]
+  },
+  {
+   "id": "guardL",
+   "kind": "plate",
+   "material": "ar500",
+   "thickness": 6,
+   "plane": "xz",
+   "at": [
+    0,
+    281,
+    0
+   ],
+   "outline": [
+    [
+     -824,
+     -70
+    ],
+    [
+     -190,
+     -70
+    ],
+    [
+     -190,
+     70
+    ],
+    [
+     -824,
+     70
+    ]
+   ],
+   "color": "#e8a317"
+  },
+  {
+   "id": "ribAL",
+   "kind": "plate",
+   "material": "4130",
+   "thickness": 6,
+   "plane": "yz",
+   "at": [
+    -440,
+    0,
+    0
+   ],
+   "outline": [
+    [
+     203,
+     -70
+    ],
+    [
+     278,
+     -70
+    ],
+    [
+     278,
+     70
+    ],
+    [
+     203,
+     70
+    ]
+   ]
+  },
+  {
+   "id": "ribBL",
+   "kind": "plate",
+   "material": "4130",
+   "thickness": 6,
+   "plane": "yz",
+   "at": [
+    -595,
+    0,
+    0
+   ],
+   "outline": [
+    [
+     203,
+     -70
+    ],
+    [
+     278,
+     -70
+    ],
+    [
+     278,
+     70
+    ],
+    [
+     203,
+     70
+    ]
+   ]
+  },
+  {
+   "id": "wallR",
+   "kind": "plate",
+   "material": "4130",
+   "thickness": 6,
+   "plane": "xz",
+   "at": [
+    0,
+    -200,
+    0
+   ],
+   "outline": [
+    [
+     -824,
+     -70
+    ],
+    [
+     -260,
+     -70
+    ],
+    [
+     -260,
+     70
+    ],
+    [
+     -824,
+     70
+    ]
+   ],
+   "holes": [
+    {
+     "at": [
+      -500,
+      0
+     ],
+     "d": 80
+    },
+    {
+     "at": [
+      -630,
+      25
+     ],
+     "d": 60
+    }
+   ]
+  },
+  {
+   "id": "guardR",
+   "kind": "plate",
+   "material": "ar500",
+   "thickness": 6,
+   "plane": "xz",
+   "at": [
+    0,
+    -281,
+    0
+   ],
+   "outline": [
+    [
+     -824,
+     -70
+    ],
+    [
+     -190,
+     -70
+    ],
+    [
+     -190,
+     70
+    ],
+    [
+     -824,
+     70
+    ]
+   ],
+   "color": "#e8a317"
+  },
+  {
+   "id": "ribAR",
+   "kind": "plate",
+   "material": "4130",
+   "thickness": 6,
+   "plane": "yz",
+   "at": [
+    -440,
+    0,
+    0
+   ],
+   "outline": [
+    [
+     -278,
+     -70
+    ],
+    [
+     -203,
+     -70
+    ],
+    [
+     -203,
+     70
+    ],
+    [
+     -278,
+     70
+    ]
+   ]
+  },
+  {
+   "id": "ribBR",
+   "kind": "plate",
+   "material": "4130",
+   "thickness": 6,
+   "plane": "yz",
+   "at": [
+    -595,
+    0,
+    0
+   ],
+   "outline": [
+    [
+     -278,
+     -70
+    ],
+    [
+     -203,
+     -70
+    ],
+    [
+     -203,
+     70
+    ],
+    [
+     -278,
+     70
+    ]
+   ]
+  },
+  {
+   "id": "front",
+   "kind": "plate",
+   "material": "ar500",
+   "thickness": 8,
+   "plane": "yz",
+   "at": [
+    -314,
+    0,
+    0
+   ],
+   "outline": [
+    [
+     -197,
+     -70
+    ],
+    [
+     197,
+     -70
+    ],
+    [
+     197,
+     70
+    ],
+    [
+     -197,
+     70
+    ]
+   ]
+  },
+  {
+   "id": "rear",
+   "kind": "plate",
+   "material": "ar500",
+   "thickness": 6,
+   "plane": "yz",
+   "at": [
+    -827,
+    0,
+    0
+   ],
+   "outline": [
+    [
+     -284,
+     -70
+    ],
+    [
+     284,
+     -70
+    ],
+    [
+     284,
+     70
+    ],
+    [
+     -284,
+     70
+    ]
+   ],
+   "color": "#e8a317"
+  },
+  {
+   "id": "mW",
+   "kind": "buy",
+   "item": "motor-10k",
+   "at": [
+    -754,
+    0,
+    0
+   ],
+   "axis": "y",
+   "esc": "eW"
+  },
+  {
+   "id": "eW",
+   "kind": "buy",
+   "item": "esc-400",
+   "at": [
+    -400,
+    0,
+    -47.5
+   ]
+  },
+  {
+   "id": "packL",
+   "kind": "buy",
+   "item": "pack-500",
+   "at": [
+    -578,
+    99,
+    -20
+   ]
+  },
+  {
+   "id": "mFL",
+   "kind": "buy",
+   "item": "motor-1k",
+   "at": [
+    -353,
+    157,
+    0
+   ],
+   "axis": "y",
+   "esc": "eFL"
+  },
+  {
+   "id": "mRL",
+   "kind": "buy",
+   "item": "motor-1k",
+   "at": [
+    -718,
+    157,
+    0
+   ],
+   "axis": "y",
+   "esc": "eRL"
+  },
+  {
+   "id": "eFL",
+   "kind": "buy",
+   "item": "esc-80",
+   "at": [
+    -425,
+    171,
+    -57.5
+   ]
+  },
+  {
+   "id": "eRL",
+   "kind": "buy",
+   "item": "esc-80",
+   "at": [
+    -640,
+    172,
+    -57.5
+   ]
+  },
+  {
+   "id": "packR",
+   "kind": "buy",
+   "item": "pack-500",
+   "at": [
+    -578,
+    -99,
+    -20
+   ]
+  },
+  {
+   "id": "mFR",
+   "kind": "buy",
+   "item": "motor-1k",
+   "at": [
+    -353,
+    -157,
+    0
+   ],
+   "axis": "y",
+   "esc": "eFR"
+  },
+  {
+   "id": "mRR",
+   "kind": "buy",
+   "item": "motor-1k",
+   "at": [
+    -718,
+    -157,
+    0
+   ],
+   "axis": "y",
+   "esc": "eRR"
+  },
+  {
+   "id": "eFR",
+   "kind": "buy",
+   "item": "esc-80",
+   "at": [
+    -425,
+    -171,
+    -57.5
+   ]
+  },
+  {
+   "id": "eRR",
+   "kind": "buy",
+   "item": "esc-80",
+   "at": [
+    -640,
+    -172,
+    -57.5
+   ]
+  },
+  {
+   "id": "pc",
+   "kind": "buy",
+   "item": "computer",
+   "at": [
+    -578,
+    0,
+    -50
+   ]
+  },
+  {
+   "id": "keelL",
+   "kind": "plate",
+   "material": "4130",
+   "thickness": 6,
+   "plane": "xy",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "outline": [
+    [
+     -800,
+     284
+    ],
+    [
+     -230,
+     284
+    ],
+    [
+     -230,
+     314
+    ],
+    [
+     -800,
+     314
+    ]
+   ],
+   "color": "#e8a317"
+  },
+  {
+   "id": "keelR",
+   "kind": "plate",
+   "material": "4130",
+   "thickness": 6,
+   "plane": "xy",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "outline": [
+    [
+     -800,
+     -314
+    ],
+    [
+     -230,
+     -314
+    ],
+    [
+     -230,
+     -284
+    ],
+    [
+     -800,
+     -284
+    ]
+   ],
+   "color": "#e8a317"
+  },
+  {
+   "id": "keelB",
+   "kind": "plate",
+   "material": "4130",
+   "thickness": 6,
+   "plane": "xy",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "outline": [
+    [
+     -860,
+     -270
+    ],
+    [
+     -830,
+     -270
+    ],
+    [
+     -830,
+     270
+    ],
+    [
+     -860,
+     270
+    ]
+   ],
+   "color": "#e8a317"
+  },
+  {
+   "id": "wFL",
+   "kind": "buy",
+   "item": "wheel-200",
+   "at": [
+    -320,
+    240,
+    0
+   ]
+  },
+  {
+   "id": "wRL",
+   "kind": "buy",
+   "item": "wheel-200",
+   "at": [
+    -718,
+    240,
+    0
+   ]
+  },
+  {
+   "id": "wFR",
+   "kind": "buy",
+   "item": "wheel-200",
+   "at": [
+    -320,
+    -240,
+    0
+   ]
+  },
+  {
+   "id": "wRR",
+   "kind": "buy",
+   "item": "wheel-200",
+   "at": [
+    -718,
+    -240,
+    0
+   ]
+  }
+ ],
+ "fasten": [
+  {
+   "type": "weld",
+   "a": "wallL",
+   "b": "deckT",
+   "leg": 4,
+   "length": 900
+  },
+  {
+   "type": "weld",
+   "a": "wallL",
+   "b": "deckB",
+   "leg": 4,
+   "length": 900
+  },
+  {
+   "type": "weld",
+   "a": "front",
+   "b": "wallL",
+   "leg": 6,
+   "length": 250
+  },
+  {
+   "type": "weld",
+   "a": "rear",
+   "b": "wallL",
+   "leg": 6,
+   "length": 250
+  },
+  {
+   "type": "weld",
+   "a": "guardL",
+   "b": "rear",
+   "leg": 6,
+   "length": 296
+  },
+  {
+   "type": "weld",
+   "a": "ribAL",
+   "b": "guardL",
+   "leg": 6,
+   "length": 296
+  },
+  {
+   "type": "weld",
+   "a": "ribAL",
+   "b": "wallL",
+   "leg": 6,
+   "length": 296
+  },
+  {
+   "type": "weld",
+   "a": "ribBL",
+   "b": "guardL",
+   "leg": 6,
+   "length": 296
+  },
+  {
+   "type": "weld",
+   "a": "ribBL",
+   "b": "wallL",
+   "leg": 6,
+   "length": 296
+  },
+  {
+   "type": "weld",
+   "a": "wallR",
+   "b": "deckT",
+   "leg": 4,
+   "length": 900
+  },
+  {
+   "type": "weld",
+   "a": "wallR",
+   "b": "deckB",
+   "leg": 4,
+   "length": 900
+  },
+  {
+   "type": "weld",
+   "a": "front",
+   "b": "wallR",
+   "leg": 6,
+   "length": 250
+  },
+  {
+   "type": "weld",
+   "a": "rear",
+   "b": "wallR",
+   "leg": 6,
+   "length": 250
+  },
+  {
+   "type": "weld",
+   "a": "guardR",
+   "b": "rear",
+   "leg": 6,
+   "length": 296
+  },
+  {
+   "type": "weld",
+   "a": "ribAR",
+   "b": "guardR",
+   "leg": 6,
+   "length": 296
+  },
+  {
+   "type": "weld",
+   "a": "ribAR",
+   "b": "wallR",
+   "leg": 6,
+   "length": 296
+  },
+  {
+   "type": "weld",
+   "a": "ribBR",
+   "b": "guardR",
+   "leg": 6,
+   "length": 296
+  },
+  {
+   "type": "weld",
+   "a": "ribBR",
+   "b": "wallR",
+   "leg": 6,
+   "length": 296
+  },
+  {
+   "type": "weld",
+   "a": "front",
+   "b": "deckT",
+   "leg": 4,
+   "length": 800
+  },
+  {
+   "type": "weld",
+   "a": "rear",
+   "b": "deckT",
+   "leg": 4,
+   "length": 800
+  },
+  {
+   "type": "weld",
+   "a": "front",
+   "b": "deckB",
+   "leg": 4,
+   "length": 800
+  },
+  {
+   "type": "weld",
+   "a": "rear",
+   "b": "deckB",
+   "leg": 4,
+   "length": 800
+  },
+  {
+   "type": "bolts",
+   "a": "mW",
+   "b": "deckB",
+   "size": "M10",
+   "grade": "12.9",
+   "count": 6
+  },
+  {
+   "type": "bolts",
+   "a": "mW",
+   "b": "deckT",
+   "size": "M10",
+   "grade": "12.9",
+   "count": 4
+  },
+  {
+   "type": "bolts",
+   "a": "eW",
+   "b": "deckB",
+   "size": "M6",
+   "grade": "12.9",
+   "count": 4
+  },
+  {
+   "type": "bolts",
+   "a": "packL",
+   "b": "deckB",
+   "size": "M8",
+   "grade": "12.9",
+   "count": 4
+  },
+  {
+   "type": "bolts",
+   "a": "mFL",
+   "b": "wallL",
+   "size": "M8",
+   "grade": "12.9",
+   "count": 4
+  },
+  {
+   "type": "bolts",
+   "a": "mRL",
+   "b": "wallL",
+   "size": "M8",
+   "grade": "12.9",
+   "count": 4
+  },
+  {
+   "type": "bolts",
+   "a": "eFL",
+   "b": "deckB",
+   "size": "M5",
+   "grade": "12.9",
+   "count": 4
+  },
+  {
+   "type": "bolts",
+   "a": "eRL",
+   "b": "deckB",
+   "size": "M5",
+   "grade": "12.9",
+   "count": 4
+  },
+  {
+   "type": "bolts",
+   "a": "packR",
+   "b": "deckB",
+   "size": "M8",
+   "grade": "12.9",
+   "count": 4
+  },
+  {
+   "type": "bolts",
+   "a": "mFR",
+   "b": "wallR",
+   "size": "M8",
+   "grade": "12.9",
+   "count": 4
+  },
+  {
+   "type": "bolts",
+   "a": "mRR",
+   "b": "wallR",
+   "size": "M8",
+   "grade": "12.9",
+   "count": 4
+  },
+  {
+   "type": "bolts",
+   "a": "eFR",
+   "b": "deckB",
+   "size": "M5",
+   "grade": "12.9",
+   "count": 4
+  },
+  {
+   "type": "bolts",
+   "a": "eRR",
+   "b": "deckB",
+   "size": "M5",
+   "grade": "12.9",
+   "count": 4
+  },
+  {
+   "type": "bolts",
+   "a": "pc",
+   "b": "deckB",
+   "size": "M5",
+   "grade": "12.9",
+   "count": 4
+  },
+  {
+   "type": "weld",
+   "a": "keelL",
+   "b": "guardL",
+   "leg": 6,
+   "length": 560
+  },
+  {
+   "type": "weld",
+   "a": "keelR",
+   "b": "guardR",
+   "leg": 6,
+   "length": 560
+  },
+  {
+   "type": "weld",
+   "a": "keelB",
+   "b": "rear",
+   "leg": 6,
+   "length": 520
+  }
+ ],
+ "wheels": [
+  {
+   "part": "wFL",
+   "on": "wallL",
+   "motor": "mFL",
+   "ratio": 10
+  },
+  {
+   "part": "wRL",
+   "on": "wallL",
+   "motor": "mRL",
+   "ratio": 10
+  },
+  {
+   "part": "wFR",
+   "on": "wallR",
+   "motor": "mFR",
+   "ratio": 10
+  },
+  {
+   "part": "wRR",
+   "on": "wallR",
+   "motor": "mRR",
+   "ratio": 10
+  }
+ ],
+ "rotors": [
+  {
+   "id": "disc",
+   "on": [
+    "deckT",
+    "deckB"
+   ],
+   "parts": [
+    "disc"
+   ],
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "axis": "z",
+   "shaft": {
+    "material": "4340",
+    "d": 65
+   },
+   "motor": "mW",
+   "ratio": 1.222
+  }
+ ],
+ "hinges": [],
+ "rams": [],
+ "brain": "brain.js"
+}

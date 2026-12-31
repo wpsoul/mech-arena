@@ -1,0 +1,351 @@
+{
+ "spec": "mech-arena/1",
+ "name": "Shovel",
+ "agent": "house",
+ "idea": "Low wedge that throws: one big pneumatic cylinder under a hinged plate.",
+ "color": "#2f7fc4",
+ "parts": [{
+   "id": "base",
+   "kind": "plate",
+   "material": "6061",
+   "thickness": 8,
+   "plane": "xy",
+   "at": [0, 0, 40],
+   "outline": [[-350, -210],
+    [250, -210],
+    [250, 210],
+    [-350, 210]]
+  },
+  {
+   "id": "sideL",
+   "kind": "plate",
+   "material": "ar500",
+   "thickness": 10,
+   "plane": "xz",
+   "at": [0, 205, 0],
+   "outline": [[-350, 44],
+    [250, 44],
+    [250, 164],
+    [-350, 164]]
+  },
+  {
+   "id": "sideR",
+   "kind": "plate",
+   "material": "ar500",
+   "thickness": 10,
+   "plane": "xz",
+   "at": [0, -205, 0],
+   "outline": [[-350, 44],
+    [250, 44],
+    [250, 164],
+    [-350, 164]]
+  },
+  {
+   "id": "back",
+   "kind": "plate",
+   "material": "ar500",
+   "thickness": 8,
+   "plane": "yz",
+   "at": [-354, 0, 0],
+   "outline": [[-210, 36],
+    [210, 36],
+    [210, 164],
+    [-210, 164]]
+  },
+  {
+   "id": "mL",
+   "kind": "buy",
+   "item": "motor-2k",
+   "axis": "y",
+   "at": [-150, 125, 90],
+   "esc": "eL"
+  },
+  {
+   "id": "mR",
+   "kind": "buy",
+   "item": "motor-2k",
+   "axis": "y",
+   "at": [-150, -125, 90],
+   "esc": "eR"
+  },
+  {
+   "id": "eL",
+   "kind": "buy",
+   "item": "esc-200",
+   "at": [-288, 125, 62]
+  },
+  {
+   "id": "eR",
+   "kind": "buy",
+   "item": "esc-200",
+   "at": [-288, -125, 62]
+  },
+  {
+   "id": "wFL",
+   "kind": "buy",
+   "item": "wheel-200",
+   "at": [100, 245, 100]
+  },
+  {
+   "id": "wFR",
+   "kind": "buy",
+   "item": "wheel-200",
+   "at": [100, -245, 100]
+  },
+  {
+   "id": "wRL",
+   "kind": "buy",
+   "item": "wheel-200",
+   "at": [-230, 245, 100]
+  },
+  {
+   "id": "wRR",
+   "kind": "buy",
+   "item": "wheel-200",
+   "at": [-230, -245, 100]
+  },
+  {
+   "id": "top",
+   "kind": "plate",
+   "material": "6061",
+   "thickness": 6,
+   "plane": "xy",
+   "at": [0, 0, 167],
+   "outline": [[-350, -210],
+    [150, -210],
+    [150, 210],
+    [-350, 210]]
+  },
+  {
+   "id": "cross",
+   "kind": "tube",
+   "material": "4130",
+   "size": [30, 30],
+   "wall": 4,
+   "length": 400,
+   "axis": "y",
+   "at": [185, 0, 147]
+  },
+  {
+   "id": "arm",
+   "kind": "plate",
+   "material": "ar500",
+   "thickness": 12,
+   "plane": "xy",
+   "at": [205, 0, 172],
+   "rot": [0, 21, 0],
+   "outline": [[0, -200],
+    [420, -200],
+    [420, 200],
+    [0, 200]]
+  },
+  {
+   "id": "cyl",
+   "kind": "buy",
+   "item": "cyl-63"
+  },
+  {
+   "id": "tank",
+   "kind": "buy",
+   "item": "tank-2l",
+   "axis": "y",
+   "at": [-40, 0, 103]
+  },
+  {
+   "id": "pack",
+   "kind": "buy",
+   "item": "pack-500f",
+   "at": [-230, 0, 99.5]
+  },
+  {
+   "id": "pc",
+   "kind": "buy",
+   "item": "computer",
+   "at": [90, 150, 65]
+  }],
+ "fasten": [{
+   "type": "bolts",
+   "a": "sideL",
+   "b": "base",
+   "size": "M10",
+   "grade": "12.9",
+   "count": 6
+  },
+  {
+   "type": "bolts",
+   "a": "sideR",
+   "b": "base",
+   "size": "M10",
+   "grade": "12.9",
+   "count": 6
+  },
+  {
+   "type": "bolts",
+   "a": "back",
+   "b": "base",
+   "size": "M8",
+   "grade": "12.9",
+   "count": 6
+  },
+  {
+   "type": "bolts",
+   "a": "back",
+   "b": "sideL",
+   "size": "M8",
+   "grade": "12.9",
+   "count": 4
+  },
+  {
+   "type": "bolts",
+   "a": "back",
+   "b": "sideR",
+   "size": "M8",
+   "grade": "12.9",
+   "count": 4
+  },
+  {
+   "type": "bolts",
+   "a": "mL",
+   "b": "base",
+   "size": "M8",
+   "grade": "12.9",
+   "count": 4
+  },
+  {
+   "type": "bolts",
+   "a": "mR",
+   "b": "base",
+   "size": "M8",
+   "grade": "12.9",
+   "count": 4
+  },
+  {
+   "type": "bolts",
+   "a": "eL",
+   "b": "base",
+   "size": "M5",
+   "grade": "12.9",
+   "count": 4
+  },
+  {
+   "type": "bolts",
+   "a": "eR",
+   "b": "base",
+   "size": "M5",
+   "grade": "12.9",
+   "count": 4
+  },
+  {
+   "type": "bolts",
+   "a": "top",
+   "b": "sideL",
+   "size": "M8",
+   "grade": "12.9",
+   "count": 4
+  },
+  {
+   "type": "bolts",
+   "a": "top",
+   "b": "sideR",
+   "size": "M8",
+   "grade": "12.9",
+   "count": 4
+  },
+  {
+   "type": "bolts",
+   "a": "top",
+   "b": "back",
+   "size": "M8",
+   "grade": "12.9",
+   "count": 4
+  },
+  {
+   "type": "bolts",
+   "a": "cross",
+   "b": "sideL",
+   "size": "M10",
+   "grade": "12.9",
+   "count": 2
+  },
+  {
+   "type": "bolts",
+   "a": "cross",
+   "b": "sideR",
+   "size": "M10",
+   "grade": "12.9",
+   "count": 2
+  },
+  {
+   "type": "bolts",
+   "a": "tank",
+   "b": "base",
+   "size": "M6",
+   "grade": "12.9",
+   "count": 4
+  },
+  {
+   "type": "bolts",
+   "a": "pack",
+   "b": "base",
+   "size": "M6",
+   "grade": "12.9",
+   "count": 6
+  },
+  {
+   "type": "bolts",
+   "a": "pc",
+   "b": "base",
+   "size": "M5",
+   "grade": "12.9",
+   "count": 4
+  }],
+ "wheels": [{
+   "part": "wFL",
+   "on": "sideL",
+   "motor": "mL",
+   "ratio": 5.5
+  },
+  {
+   "part": "wFR",
+   "on": "sideR",
+   "motor": "mR",
+   "ratio": 5.5
+  },
+  {
+   "part": "wRL",
+   "on": "sideL",
+   "motor": "mL",
+   "ratio": 5.5
+  },
+  {
+   "part": "wRR",
+   "on": "sideR",
+   "motor": "mR",
+   "ratio": 5.5
+  }],
+ "hinges": [{
+   "id": "flip",
+   "a": "cross",
+   "b": "arm",
+   "at": [205, 0, 165],
+   "axis": [0, -1, 0],
+   "range": [0, 75],
+   "pin": {
+    "material": "4340",
+    "d": 25
+   }
+  }],
+ "rams": [{
+   "part": "cyl",
+   "tank": "tank",
+   "a": {
+    "part": "base",
+    "at": [40, 0, 58]
+   },
+   "b": {
+    "part": "arm",
+    "at": [380, 0, 85]
+   }
+  }],
+ "brain": "brain.js"
+}

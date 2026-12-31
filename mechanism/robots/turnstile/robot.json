@@ -1,0 +1,845 @@
+{
+ "spec": "mech-arena/1",
+ "name": "Turnstile",
+ "agent": "Claude Opus 5.6",
+ "idea": "A heavy one-piece steel bar spins flat across the whole front, held from above and below; the body is the same both ways up.",
+ "color": "#e0a21a",
+ "parts": [
+  {
+   "id": "base",
+   "kind": "plate",
+   "material": "7075",
+   "thickness": 9,
+   "plane": "xy",
+   "at": [
+    0,
+    0,
+    25.5
+   ],
+   "outline": [
+    [
+     -420,
+     -267
+    ],
+    [
+     95,
+     -267
+    ],
+    [
+     150,
+     -150
+    ],
+    [
+     300,
+     -72
+    ],
+    [
+     340,
+     -45
+    ],
+    [
+     340,
+     45
+    ],
+    [
+     300,
+     72
+    ],
+    [
+     150,
+     150
+    ],
+    [
+     95,
+     267
+    ],
+    [
+     -420,
+     267
+    ]
+   ],
+   "color": "#23262b"
+  },
+  {
+   "id": "top",
+   "kind": "plate",
+   "material": "7075",
+   "thickness": 9,
+   "plane": "xy",
+   "at": [
+    0,
+    0,
+    174.5
+   ],
+   "outline": [
+    [
+     -420,
+     -267
+    ],
+    [
+     95,
+     -267
+    ],
+    [
+     150,
+     -150
+    ],
+    [
+     300,
+     -72
+    ],
+    [
+     340,
+     -45
+    ],
+    [
+     340,
+     45
+    ],
+    [
+     300,
+     72
+    ],
+    [
+     150,
+     150
+    ],
+    [
+     95,
+     267
+    ],
+    [
+     -420,
+     267
+    ]
+   ],
+   "color": "#e0a21a"
+  },
+  {
+   "id": "noseB",
+   "kind": "plate",
+   "material": "7075",
+   "thickness": 17,
+   "plane": "xy",
+   "at": [
+    0,
+    0,
+    38.5
+   ],
+   "outline": [
+    [
+     -44,
+     -170
+    ],
+    [
+     120,
+     -150
+    ],
+    [
+     300,
+     -66
+    ],
+    [
+     334,
+     -42
+    ],
+    [
+     334,
+     42
+    ],
+    [
+     300,
+     66
+    ],
+    [
+     120,
+     150
+    ],
+    [
+     -44,
+     170
+    ]
+   ]
+  },
+  {
+   "id": "noseT",
+   "kind": "plate",
+   "material": "7075",
+   "thickness": 17,
+   "plane": "xy",
+   "at": [
+    0,
+    0,
+    161.5
+   ],
+   "outline": [
+    [
+     -44,
+     -170
+    ],
+    [
+     120,
+     -150
+    ],
+    [
+     300,
+     -66
+    ],
+    [
+     334,
+     -42
+    ],
+    [
+     334,
+     42
+    ],
+    [
+     300,
+     66
+    ],
+    [
+     120,
+     150
+    ],
+    [
+     -44,
+     170
+    ]
+   ]
+  },
+  {
+   "id": "sideL",
+   "kind": "plate",
+   "material": "ar500",
+   "thickness": 8,
+   "plane": "xz",
+   "at": [
+    0,
+    262,
+    0
+   ],
+   "outline": [
+    [
+     -420,
+     30
+    ],
+    [
+     95,
+     30
+    ],
+    [
+     95,
+     170
+    ],
+    [
+     -420,
+     170
+    ]
+   ]
+  },
+  {
+   "id": "sideR",
+   "kind": "plate",
+   "material": "ar500",
+   "thickness": 8,
+   "plane": "xz",
+   "at": [
+    0,
+    -262,
+    0
+   ],
+   "outline": [
+    [
+     -420,
+     30
+    ],
+    [
+     95,
+     30
+    ],
+    [
+     95,
+     170
+    ],
+    [
+     -420,
+     170
+    ]
+   ]
+  },
+  {
+   "id": "back",
+   "kind": "plate",
+   "material": "ti64",
+   "thickness": 8,
+   "plane": "yz",
+   "at": [
+    -416,
+    0,
+    0
+   ],
+   "outline": [
+    [
+     -257,
+     30
+    ],
+    [
+     257,
+     30
+    ],
+    [
+     257,
+     170
+    ],
+    [
+     -257,
+     170
+    ]
+   ]
+  },
+  {
+   "id": "wall",
+   "kind": "plate",
+   "material": "7075",
+   "thickness": 12,
+   "plane": "yz",
+   "at": [
+    -49,
+    0,
+    0
+   ],
+   "outline": [
+    [
+     -257,
+     30
+    ],
+    [
+     257,
+     30
+    ],
+    [
+     257,
+     170
+    ],
+    [
+     -257,
+     170
+    ]
+   ]
+  },
+  {
+   "id": "bar",
+   "kind": "plate",
+   "material": "ar500",
+   "thickness": 58,
+   "plane": "xy",
+   "at": [
+    270,
+    0,
+    100
+   ],
+   "color": "#d8d8d2",
+   "outline": [
+    [
+     -62,
+     -300
+    ],
+    [
+     62,
+     -300
+    ],
+    [
+     62,
+     -210
+    ],
+    [
+     56,
+     -150
+    ],
+    [
+     56,
+     150
+    ],
+    [
+     62,
+     210
+    ],
+    [
+     62,
+     300
+    ],
+    [
+     -62,
+     300
+    ],
+    [
+     -62,
+     210
+    ],
+    [
+     -56,
+     150
+    ],
+    [
+     -56,
+     -150
+    ],
+    [
+     -62,
+     -210
+    ]
+   ]
+  },
+  {
+   "id": "mW",
+   "kind": "buy",
+   "item": "motor-10k",
+   "axis": "y",
+   "at": [
+    -126,
+    0,
+    100
+   ],
+   "esc": "eW"
+  },
+  {
+   "id": "mL",
+   "kind": "buy",
+   "item": "motor-2k",
+   "axis": "y",
+   "at": [
+    -105,
+    205,
+    75
+   ],
+   "esc": "eL"
+  },
+  {
+   "id": "mR",
+   "kind": "buy",
+   "item": "motor-2k",
+   "axis": "y",
+   "at": [
+    -105,
+    -205,
+    75
+   ],
+   "esc": "eR"
+  },
+  {
+   "id": "pack",
+   "kind": "buy",
+   "item": "pack-1000",
+   "at": [
+    -268,
+    0,
+    87.5
+   ],
+   "rot": [
+    0,
+    0,
+    90
+   ]
+  },
+  {
+   "id": "eW",
+   "kind": "buy",
+   "item": "esc-400",
+   "at": [
+    -325,
+    -185,
+    52.5
+   ]
+  },
+  {
+   "id": "eL",
+   "kind": "buy",
+   "item": "esc-200",
+   "at": [
+    -245,
+    194,
+    47.5
+   ],
+   "rot": [
+    0,
+    0,
+    90
+   ]
+  },
+  {
+   "id": "eR",
+   "kind": "buy",
+   "item": "esc-200",
+   "at": [
+    -374,
+    0,
+    47.5
+   ],
+   "rot": [
+    0,
+    0,
+    90
+   ]
+  },
+  {
+   "id": "pc",
+   "kind": "buy",
+   "item": "computer",
+   "at": [
+    -330,
+    194,
+    50
+   ],
+   "rot": [
+    0,
+    0,
+    90
+   ]
+  },
+  {
+   "id": "wFL",
+   "kind": "buy",
+   "item": "wheel-200",
+   "at": [
+    65,
+    332,
+    100
+   ]
+  },
+  {
+   "id": "wFR",
+   "kind": "buy",
+   "item": "wheel-200",
+   "at": [
+    65,
+    -332,
+    100
+   ]
+  },
+  {
+   "id": "wRL",
+   "kind": "buy",
+   "item": "wheel-200",
+   "at": [
+    -345,
+    332,
+    100
+   ]
+  },
+  {
+   "id": "wRR",
+   "kind": "buy",
+   "item": "wheel-200",
+   "at": [
+    -345,
+    -332,
+    100
+   ]
+  },
+  {
+   "id": "hornL",
+   "kind": "plate",
+   "material": "ar500",
+   "thickness": 6,
+   "plane": "xy",
+   "at": [
+    0,
+    0,
+    100
+   ],
+   "color": "#e0a21a",
+   "outline": [
+    [
+     -226,
+     266
+    ],
+    [
+     -52,
+     266
+    ],
+    [
+     -90,
+     408
+    ],
+    [
+     -188,
+     408
+    ]
+   ]
+  },
+  {
+   "id": "hornR",
+   "kind": "plate",
+   "material": "ar500",
+   "thickness": 6,
+   "plane": "xy",
+   "at": [
+    0,
+    0,
+    100
+   ],
+   "color": "#e0a21a",
+   "outline": [
+    [
+     -226,
+     -266
+    ],
+    [
+     -52,
+     -266
+    ],
+    [
+     -90,
+     -408
+    ],
+    [
+     -188,
+     -408
+    ]
+   ]
+  }
+ ],
+ "fasten": [
+  {
+   "type": "bolts",
+   "a": "sideL",
+   "b": "base",
+   "size": "M10",
+   "grade": "12.9",
+   "count": 7
+  },
+  {
+   "type": "bolts",
+   "a": "sideR",
+   "b": "base",
+   "size": "M10",
+   "grade": "12.9",
+   "count": 7
+  },
+  {
+   "type": "bolts",
+   "a": "back",
+   "b": "base",
+   "size": "M8",
+   "grade": "12.9",
+   "count": 6
+  },
+  {
+   "type": "bolts",
+   "a": "wall",
+   "b": "base",
+   "size": "M8",
+   "grade": "12.9",
+   "count": 6
+  },
+  {
+   "type": "bolts",
+   "a": "noseB",
+   "b": "base",
+   "size": "M12",
+   "grade": "12.9",
+   "count": 14
+  },
+  {
+   "type": "bolts",
+   "a": "sideL",
+   "b": "top",
+   "size": "M10",
+   "grade": "12.9",
+   "count": 7
+  },
+  {
+   "type": "bolts",
+   "a": "sideR",
+   "b": "top",
+   "size": "M10",
+   "grade": "12.9",
+   "count": 7
+  },
+  {
+   "type": "bolts",
+   "a": "back",
+   "b": "top",
+   "size": "M8",
+   "grade": "12.9",
+   "count": 6
+  },
+  {
+   "type": "bolts",
+   "a": "wall",
+   "b": "top",
+   "size": "M8",
+   "grade": "12.9",
+   "count": 6
+  },
+  {
+   "type": "bolts",
+   "a": "noseT",
+   "b": "top",
+   "size": "M12",
+   "grade": "12.9",
+   "count": 14
+  },
+  {
+   "type": "bolts",
+   "a": "back",
+   "b": "sideL",
+   "size": "M8",
+   "grade": "12.9",
+   "count": 4
+  },
+  {
+   "type": "bolts",
+   "a": "back",
+   "b": "sideR",
+   "size": "M8",
+   "grade": "12.9",
+   "count": 4
+  },
+  {
+   "type": "bolts",
+   "a": "wall",
+   "b": "sideL",
+   "size": "M8",
+   "grade": "12.9",
+   "count": 4
+  },
+  {
+   "type": "bolts",
+   "a": "wall",
+   "b": "sideR",
+   "size": "M8",
+   "grade": "12.9",
+   "count": 4
+  },
+  {
+   "type": "bolts",
+   "a": "mW",
+   "b": "base",
+   "size": "M12",
+   "grade": "12.9",
+   "count": 6
+  },
+  {
+   "type": "bolts",
+   "a": "mL",
+   "b": "base",
+   "size": "M10",
+   "grade": "12.9",
+   "count": 6
+  },
+  {
+   "type": "bolts",
+   "a": "mR",
+   "b": "base",
+   "size": "M10",
+   "grade": "12.9",
+   "count": 6
+  },
+  {
+   "type": "bolts",
+   "a": "pack",
+   "b": "base",
+   "size": "M8",
+   "grade": "12.9",
+   "count": 6
+  },
+  {
+   "type": "bolts",
+   "a": "eW",
+   "b": "base",
+   "size": "M8",
+   "grade": "12.9",
+   "count": 4
+  },
+  {
+   "type": "bolts",
+   "a": "eL",
+   "b": "base",
+   "size": "M8",
+   "grade": "12.9",
+   "count": 4
+  },
+  {
+   "type": "bolts",
+   "a": "eR",
+   "b": "base",
+   "size": "M8",
+   "grade": "12.9",
+   "count": 4
+  },
+  {
+   "type": "bolts",
+   "a": "pc",
+   "b": "base",
+   "size": "M8",
+   "grade": "12.9",
+   "count": 4
+  },
+  {
+   "type": "weld",
+   "a": "hornL",
+   "b": "sideL",
+   "leg": 6,
+   "length": 320
+  },
+  {
+   "type": "weld",
+   "a": "hornR",
+   "b": "sideR",
+   "leg": 6,
+   "length": 320
+  }
+ ],
+ "wheels": [
+  {
+   "part": "wFL",
+   "on": "sideL",
+   "motor": "mL",
+   "ratio": 5.5
+  },
+  {
+   "part": "wFR",
+   "on": "sideR",
+   "motor": "mR",
+   "ratio": 5.5
+  },
+  {
+   "part": "wRL",
+   "on": "sideL",
+   "motor": "mL",
+   "ratio": 5.5
+  },
+  {
+   "part": "wRR",
+   "on": "sideR",
+   "motor": "mR",
+   "ratio": 5.5
+  }
+ ],
+ "rotors": [
+  {
+   "id": "bar",
+   "on": [
+    "noseB",
+    "noseT"
+   ],
+   "parts": [
+    "bar"
+   ],
+   "at": [
+    270,
+    0,
+    100
+   ],
+   "axis": "z",
+   "shaft": {
+    "material": "s7",
+    "d": 62
+   },
+   "motor": "mW",
+   "ratio": 1.14
+  }
+ ],
+ "brain": "brain.js"
+}

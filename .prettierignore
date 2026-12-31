@@ -1,0 +1,18 @@
+# robots: the fingerprint of a result covers these files to the letter
+mechanism/robots
+mechanism/league.json
+mechanism/rules
+animality/creatures
+animality/guests
+animality/tests/robots
+# written by tools
+mechanism/sim/steel.wasm.mjs
+mechanism/tests/paths.json
+animality/sim/stock.mjs
+animality/web/mp4.js
+mechanism/web/mp4.js
+**/dist
+**/data
+**/package-lock.json
+*.html
+*.md

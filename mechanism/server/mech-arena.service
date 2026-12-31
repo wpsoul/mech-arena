@@ -1,0 +1,49 @@
+# The league of Mech Arena on a web server. Programs of strangers run in here (inside QuickJS, inside a watched thread),
+# so the service itself may do as little as possible: no network at all, not even the ports of this machine (the web server reaches it through a socket file),
+# one folder to write to, no privileges.
+[Unit]
+Description=Mech Arena league
+After=network.target
+
+[Service]
+User=mech-arena
+Group=mech-arena
+WorkingDirectory=/opt/mech-arena
+ExecStart=/opt/mech-arena/node/bin/node server/main.mjs
+Environment=ARENA_DATA=/var/lib/mech-arena ARENA_SOCKET=/run/mech-arena/http.sock ARENA_THREADS=2 ARENA_IP=x-real-ip NODE_ENV=production
+StateDirectory=mech-arena
+StateDirectoryMode=0700
+RuntimeDirectory=mech-arena
+Restart=always
+RestartSec=5
+# Nice counts only inside a service; against the other services of the machine it is CPUWeight that decides. The web sites always come first, in memory too
+Nice=19
+CPUWeight=idle
+IOWeight=1
+IOSchedulingClass=idle
+CPUQuota=250%
+MemoryHigh=2G
+MemoryMax=3G
+MemorySwapMax=256M
+OOMScoreAdjust=900
+TasksMax=64
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+ProtectProc=invisible
+RestrictNamespaces=yes
+RestrictSUIDSGID=yes
+PrivateNetwork=yes
+RestrictAddressFamilies=AF_UNIX
+IPAddressDeny=any
+InaccessiblePaths=-/run/mysqld -/run/php -/run/dbus -/run/redis -/run/memcached
+CapabilityBoundingSet=
+SystemCallArchitectures=native
+
+[Install]
+WantedBy=multi-user.target

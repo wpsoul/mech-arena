@@ -1,0 +1,36 @@
+{
+  "motor-1k":  { "type": "motor", "name": "Brushless motor 1 kW",  "cont": 1000,  "peak": 2500,  "rpm": 5200, "inertia": 0.0004, "mass": 1.3, "price": 190,  "cyl": [70, 80],   "tough": 600 },
+  "motor-2k":  { "type": "motor", "name": "Brushless motor 2.2 kW","cont": 2200,  "peak": 6000,  "rpm": 4200, "inertia": 0.0011, "mass": 2.2, "price": 340,  "cyl": [90, 95],   "tough": 1000 },
+  "motor-5k":  { "type": "motor", "name": "Brushless motor 5 kW",  "cont": 5000,  "peak": 13000, "rpm": 3600, "inertia": 0.0036, "mass": 3.9, "price": 620,  "cyl": [110, 115], "tough": 1700 },
+  "motor-10k": { "type": "motor", "name": "Brushless motor 10 kW", "cont": 10000, "peak": 26000, "rpm": 3000, "inertia": 0.0110, "mass": 7.2, "price": 1150, "cyl": [140, 140], "tough": 2800 },
+
+  "esc-80":  { "type": "esc", "name": "Motor controller 80 A",  "peak": 4000,  "mass": 0.25, "price": 140, "box": [90, 50, 25],   "tough": 120 },
+  "esc-200": { "type": "esc", "name": "Motor controller 200 A", "peak": 10000, "mass": 0.5,  "price": 290, "box": [120, 70, 35],  "tough": 180 },
+  "esc-400": { "type": "esc", "name": "Motor controller 400 A", "peak": 22000, "mass": 1.0,  "price": 640, "box": [160, 90, 45],  "tough": 260 },
+
+  "pack-250":  { "type": "battery", "name": "LiPo pack 250 Wh",     "wh": 250,  "peak": 15000, "mass": 1.7, "price": 230, "box": [150, 75, 90],   "tough": 350 },
+  "pack-500":  { "type": "battery", "name": "LiPo pack 500 Wh",     "wh": 500,  "peak": 30000, "mass": 3.3, "price": 430, "box": [200, 100, 100], "tough": 500 },
+  "pack-1000": { "type": "battery", "name": "LiPo pack 1000 Wh",    "wh": 1000, "peak": 50000, "mass": 6.4, "price": 820, "box": [260, 130, 115], "tough": 700 },
+  "pack-500f": { "type": "battery", "name": "LiFePO4 pack 500 Wh",  "wh": 500,  "peak": 15000, "mass": 5.0, "price": 390, "box": [220, 120, 110], "tough": 1500 },
+
+  "computer": { "type": "computer", "name": "Control computer and radio", "mass": 0.4, "price": 350, "box": [120, 80, 40], "tough": 220 },
+
+  "wheel-100": { "type": "wheel", "name": "Urethane wheel 100 x 40", "mu": 0.80, "mass": 0.7, "price": 45,  "cyl": [100, 40], "tough": 3000, "axle": 45 },
+  "wheel-150": { "type": "wheel", "name": "Urethane wheel 150 x 50", "mu": 0.85, "mass": 1.6, "price": 75,  "cyl": [150, 50], "tough": 5000, "axle": 80 },
+  "wheel-200": { "type": "wheel", "name": "Urethane wheel 200 x 60", "mu": 0.85, "mass": 2.6, "price": 110, "cyl": [200, 60], "tough": 7000, "axle": 110 },
+  "wheel-250": { "type": "wheel", "name": "Urethane wheel 250 x 75", "mu": 0.85, "mass": 4.2, "price": 160, "cyl": [250, 75], "tough": 9000, "axle": 140 },
+  "wheel-250s":{ "type": "wheel", "name": "Soft rubber wheel 250 x 90", "mu": 0.95, "mass": 3.0, "price": 150, "cyl": [250, 90], "tough": 3500, "axle": 110 },
+  "wheel-400": { "type": "wheel", "name": "Rubber wheel 400 x 100", "mu": 0.95, "mass": 7.5, "price": 260, "cyl": [400, 100], "tough": 7000, "axle": 180 },
+
+  "tank-2l": { "type": "tank", "name": "Air tank 2 l, 300 bar, regulator 70 bar", "gas": 60000,  "mass": 1.8, "price": 260, "cyl": [115, 300], "tough": 2500 },
+  "tank-4l": { "type": "tank", "name": "Air tank 4 l, 300 bar, regulator 70 bar", "gas": 120000, "mass": 3.2, "price": 390, "cyl": [140, 380], "tough": 3000 },
+
+  "cyl-40":  { "type": "ram", "name": "Pneumatic cylinder 40 x 150", "gas": true, "force": 8800,  "stroke": 150, "closed": 260, "speed": 7,   "mass": 1.6, "price": 310, "dia": 55, "tough": 2000 },
+  "cyl-63":  { "type": "ram", "name": "Pneumatic cylinder 63 x 200", "gas": true, "force": 21800, "stroke": 200, "closed": 320, "speed": 6,   "mass": 3.9, "price": 540, "dia": 80, "tough": 3500 },
+  "cyl-80":  { "type": "ram", "name": "Pneumatic cylinder 80 x 250", "gas": true, "force": 35200, "stroke": 250, "closed": 380, "speed": 5,   "mass": 6.8, "price": 820, "dia": 100, "tough": 5000 },
+  "screw-5": { "type": "ram", "name": "Electric screw actuator 5 kN", "force": 5000,  "stroke": 200, "closed": 330, "speed": 0.12, "power": 900,  "mass": 3.4, "price": 380, "dia": 60, "tough": 1500 },
+  "hydro-20":{ "type": "ram", "name": "Electro-hydraulic ram 20 kN",  "force": 20000, "stroke": 200, "closed": 340, "speed": 0.06, "power": 1800, "mass": 9.5, "price": 980, "dia": 90, "tough": 4000 },
+  "hydro-60": { "type": "ram", "name": "Electro-hydraulic ram 60 kN", "force": 60000, "stroke": 220, "closed": 360, "speed": 0.2, "power": 7000, "mass": 15, "price": 1900, "dia": 110, "tough": 6000 },
+
+  "magnet": { "type": "magnet", "name": "Neodymium magnet block", "pull": 600, "gap": 6, "mass": 0.7, "price": 70, "box": [60, 60, 25], "tough": 800 }
+}

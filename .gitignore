@@ -1,0 +1,7 @@
+node_modules
+dist
+data
+fights
+# whoever holds the key of a robot can change or withdraw it
+*.key.json
+.DS_Store

@@ -1,0 +1,20 @@
+{
+  "name": "mech-arena-mechanism",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node arena.mjs serve",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@dimforge/rapier3d-deterministic-compat": "^0.21.0",
+    "@fontsource-variable/archivo": "^6.0.0",
+    "quickjs-emscripten": "^0.32.0",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  },
+  "license": "Apache-2.0"
+}

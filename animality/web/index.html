@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self' data: blob:; worker-src 'self' blob:; object-src 'none'; form-action 'none'"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mech Arena: Animality</title><meta name="theme-color" content="#0b0c0e">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230b0c0e'/%3E%3Crect x='5' y='11' width='10' height='10' fill='%23e5422b'/%3E%3Crect x='17' y='11' width='10' height='10' fill='%232f86e0'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="load" role="progressbar" aria-label="Loading" aria-valuemin="0" aria-valuemax="100">
+  <div class="meet">
+    <svg class="red" viewBox="0 0 150 65" aria-hidden="true"><g class="l1"><path d="M58 40 40 14 20 60M66 44 52 20 38 62"/></g><g class="l2"><path d="M82 44 96 20 108 62M90 40 110 14 128 60"/></g><path class="fang" d="M96 40 122 34 140 48"/><path class="body" d="M58 38Q74 24 94 36 88 50 72 50 60 50 58 38z"/><ellipse class="body" cx="42" cy="36" rx="24" ry="15"/></svg>
+    <svg class="blue" viewBox="0 0 150 65" aria-hidden="true"><g class="l1"><path d="M58 40 40 14 20 60M66 44 52 20 38 62"/></g><g class="l2"><path d="M82 44 96 20 108 62M90 40 110 14 128 60"/></g><path class="fang" d="M96 40 122 34 140 48"/><path class="body" d="M58 38Q74 24 94 36 88 50 72 50 60 50 58 38z"/><ellipse class="body" cx="42" cy="36" rx="24" ry="15"/></svg>
+    <i class="hit"></i>
+  </div>
+  <b>Animality</b><p id="fail" hidden></p>
+</div>
+<header>
+  <a id="home" href="../" aria-label="All battles" title="All battles"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2.5" y="3" width="4" height="14" rx="1"/><rect x="8" y="3" width="4" height="14" rx="1"/><rect x="13.5" y="3" width="4" height="14" rx="1"/></svg></a>
+  <button class="who a" id="whoA" aria-expanded="false"><i></i><span><b></b><small></small></span><span class="falls" role="img" aria-label="Legs"></span></button>
+  <dl class="dials a" id="dialsA"></dl>
+  <div class="clock"><time id="clock">2:00</time><small id="call"></small></div>
+  <dl class="dials b" id="dialsB"></dl>
+  <button class="who b" id="whoB" aria-expanded="false"><span class="falls" role="img" aria-label="Legs"></span><span><b></b><small></small></span><i></i></button>
+</header>
+<main>
+  <section id="stage" aria-label="Arena"><div id="title"></div><i id="spot" hidden></i></section>
+  <aside id="panel" hidden></aside>
+  <section id="damage" aria-label="Damage"></section>
+</main>
+<section id="choose" aria-label="Choose the robots"></section>
+<footer>
+  <button id="play" class="main"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path class="go" d="M7 4.5v15l12-7.5z"/><path class="stop" d="M6 4.5h4v15H6zM14 4.5h4v15h-4z"/></svg><span>Fight</span></button>
+  <div id="line" role="slider" tabindex="0" aria-label="Time in the fight" aria-valuemin="0" aria-valuemax="120" aria-valuenow="0"><div class="track"><i class="ready"></i><i class="done"></i></div><div class="ticks"></div></div>
+  <div id="reel"><button aria-label="Previous moment"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button><ol></ol><button aria-label="Next moment"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button></div>
+  <button id="slow" aria-label="Slowmo Hits" title="Slowmo Hits" aria-pressed="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 13a6 6 0 1 0 12 0 4 4 0 1 0-8 0 2 2 0 0 0 4 0"/><circle cx="10" cy="13" r="8"/><path d="M2 21h12c4.400 0 8-3.600 8-8V7a2 2 0 1 0-4 0v6M18 3l1.100 2.200M22 3l-1.100 2.200"/><path class="no" d="M3 2l19 20"/></svg><span>Slowmo Hits</span></button>
+  <button id="sound" aria-label="Sound" title="Sound" aria-pressed="true"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 4.700a.7.7 0 0 0-1.200-.5L6.400 7.600A1.400 1.400 0 0 1 5.400 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.400a1.400 1.400 0 0 1 1 .4l3.400 3.400a.7.7 0 0 0 1.200-.5z"/><path class="wave" d="M16 9a5 5 0 0 1 0 6M19.400 18.400a9 9 0 0 0 0-12.700"/><path class="no" d="m22 9-6 6M16 9l6 6"/></svg></button>
+  <button id="video" aria-label="Download video" title="Download video" data-state="idle" hidden><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2.500"/><path d="M12 7.800v7.400M8.800 12.200l3.200 3.200 3.200-3.200M5.500 8h.01M5.500 12h.01M5.500 16h.01M18.500 8h.01M18.500 12h.01M18.500 16h.01"/></svg><span>Video</span></button>
+  <div class="set" id="speed" role="group" aria-label="Speed"><button data-v="0.1">0.1x</button><button data-v="0.3">0.3x</button><button data-v="1" aria-pressed="true">1x</button></div>
+  <div id="view"><button id="look" aria-label="View" title="View" aria-expanded="false" aria-controls="cams"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m16 13 5.2 3.5a.5.5 0 0 0 .8-.4V7.900a.5.5 0 0 0-.8-.4L16 10.500"/><rect x="2" y="6" width="14" height="12" rx="2"/></svg><i></i></button><div class="set" id="cams" role="group" aria-label="Camera"><button data-v="auto" aria-pressed="true">Auto</button><button data-v="A">Red</button><button data-v="B">Blue</button><button data-v="top">Top</button></div></div>
+  <button id="upload" aria-expanded="false"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 13V3M5.5 7.5 10 3l4.5 4.5M3 13v4h14v-4"/></svg><span>Upload your robot</span><span class="shut">Close</span></button>
+  <button id="log" aria-expanded="false" aria-label="Fight log"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg><span>Fight log</span></button>
+  <button id="again" hidden aria-label="New fight"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 17.5 3 6V3h3l11.5 11.5M13 19l6-6M16 16l4 4M19 21l2-2M14.5 6.5 18 3h3v3l-3.500 3.500M5 14l4 4M7 17l-3 3M3 19l2 2"/></svg><span>New fight</span></button>
+</footer>
+<input type="file" id="file" accept=".creature,.json,.js,.mjs,.glb" multiple hidden>
+<script type="module" src="boot.js"></script>
+</body>
+</html>

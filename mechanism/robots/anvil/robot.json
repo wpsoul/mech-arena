@@ -1,0 +1,430 @@
+{
+ "spec": "mech-arena/1",
+ "name": "Anvil",
+ "agent": "house",
+ "idea": "Vertical disc between two uprights, four wheels, steel box.",
+ "color": "#d9482b",
+ "parts": [{
+   "id": "base",
+   "kind": "plate",
+   "material": "6061",
+   "thickness": 8,
+   "plane": "xy",
+   "at": [0, 0, 40],
+   "outline": [[-350, -210],
+    [250, -210],
+    [250, 210],
+    [-350, 210]]
+  },
+  {
+   "id": "sideL",
+   "kind": "plate",
+   "material": "ar500",
+   "thickness": 10,
+   "plane": "xz",
+   "at": [0, 205, 0],
+   "outline": [[-350, 44],
+    [250, 44],
+    [250, 164],
+    [-350, 164]]
+  },
+  {
+   "id": "sideR",
+   "kind": "plate",
+   "material": "ar500",
+   "thickness": 10,
+   "plane": "xz",
+   "at": [0, -205, 0],
+   "outline": [[-350, 44],
+    [250, 44],
+    [250, 164],
+    [-350, 164]]
+  },
+  {
+   "id": "back",
+   "kind": "plate",
+   "material": "ar500",
+   "thickness": 8,
+   "plane": "yz",
+   "at": [-354, 0, 0],
+   "outline": [[-210, 36],
+    [210, 36],
+    [210, 164],
+    [-210, 164]]
+  },
+  {
+   "id": "mL",
+   "kind": "buy",
+   "item": "motor-2k",
+   "axis": "y",
+   "at": [-150, 125, 90],
+   "esc": "eL"
+  },
+  {
+   "id": "mR",
+   "kind": "buy",
+   "item": "motor-2k",
+   "axis": "y",
+   "at": [-150, -125, 90],
+   "esc": "eR"
+  },
+  {
+   "id": "eL",
+   "kind": "buy",
+   "item": "esc-200",
+   "at": [-288, 125, 62]
+  },
+  {
+   "id": "eR",
+   "kind": "buy",
+   "item": "esc-200",
+   "at": [-288, -125, 62]
+  },
+  {
+   "id": "wFL",
+   "kind": "buy",
+   "item": "wheel-200",
+   "at": [195, 245, 100]
+  },
+  {
+   "id": "wFR",
+   "kind": "buy",
+   "item": "wheel-200",
+   "at": [195, -245, 100]
+  },
+  {
+   "id": "wRL",
+   "kind": "buy",
+   "item": "wheel-200",
+   "at": [-230, 245, 100]
+  },
+  {
+   "id": "wRR",
+   "kind": "buy",
+   "item": "wheel-200",
+   "at": [-230, -245, 100]
+  },
+  {
+   "id": "top",
+   "kind": "plate",
+   "material": "6061",
+   "thickness": 6,
+   "plane": "xy",
+   "at": [0, 0, 167],
+   "outline": [[-350, -210],
+    [250, -210],
+    [250, 210],
+    [-350, 210]]
+  },
+  {
+   "id": "front",
+   "kind": "plate",
+   "material": "ar500",
+   "thickness": 10,
+   "plane": "yz",
+   "at": [255, 0, 0],
+   "outline": [[-210, 36],
+    [210, 36],
+    [210, 170],
+    [-210, 170]]
+  },
+  {
+   "id": "forkL",
+   "kind": "plate",
+   "material": "7075",
+   "thickness": 20,
+   "plane": "xz",
+   "at": [0, 60, 0],
+   "outline": [[260, 40],
+    [380, 70],
+    [500, 150],
+    [500, 240],
+    [420, 240],
+    [260, 168]]
+  },
+  {
+   "id": "forkR",
+   "kind": "plate",
+   "material": "7075",
+   "thickness": 20,
+   "plane": "xz",
+   "at": [0, -60, 0],
+   "outline": [[260, 40],
+    [380, 70],
+    [500, 150],
+    [500, 240],
+    [420, 240],
+    [260, 168]]
+  },
+  {
+   "id": "disc",
+   "kind": "plate",
+   "material": "ar500",
+   "thickness": 30,
+   "plane": "xz",
+   "at": [0, 0, 0],
+   "outline": [[591.6, 271.9],
+    [572.8, 298.9],
+    [548.4, 321.2],
+    [519.8, 337.5],
+    [488.4, 347.3],
+    [455.5, 349.9],
+    [422.9, 345.3],
+    [392, 333.7],
+    [364.5, 315.7],
+    [341.5, 292],
+    [324.3, 263.9],
+    [313.6, 232.8],
+    [310, 200],
+    [280, 200],
+    [288, 146.8],
+    [328.4, 128.1],
+    [347.2, 101.1],
+    [371.6, 78.8],
+    [400.2, 62.5],
+    [431.6, 52.7],
+    [464.5, 50.1],
+    [497.1, 54.7],
+    [528, 66.3],
+    [555.5, 84.3],
+    [578.5, 108],
+    [595.7, 136.1],
+    [606.4, 167.2],
+    [610, 200],
+    [640, 200],
+    [632, 253.2]]
+  },
+  {
+   "id": "mW",
+   "kind": "buy",
+   "item": "motor-5k",
+   "axis": "y",
+   "at": [150, 0, 99],
+   "esc": "eW"
+  },
+  {
+   "id": "eW",
+   "kind": "buy",
+   "item": "esc-400",
+   "at": [-265, 0, 67]
+  },
+  {
+   "id": "pack",
+   "kind": "buy",
+   "item": "pack-500",
+   "at": [-20, 0, 95]
+  },
+  {
+   "id": "pc",
+   "kind": "buy",
+   "item": "computer",
+   "at": [150, 140, 65]
+  }],
+ "fasten": [{
+   "type": "bolts",
+   "a": "sideL",
+   "b": "base",
+   "size": "M10",
+   "grade": "12.9",
+   "count": 6
+  },
+  {
+   "type": "bolts",
+   "a": "sideR",
+   "b": "base",
+   "size": "M10",
+   "grade": "12.9",
+   "count": 6
+  },
+  {
+   "type": "bolts",
+   "a": "back",
+   "b": "base",
+   "size": "M8",
+   "grade": "12.9",
+   "count": 6
+  },
+  {
+   "type": "bolts",
+   "a": "back",
+   "b": "sideL",
+   "size": "M8",
+   "grade": "12.9",
+   "count": 4
+  },
+  {
+   "type": "bolts",
+   "a": "back",
+   "b": "sideR",
+   "size": "M8",
+   "grade": "12.9",
+   "count": 4
+  },
+  {
+   "type": "bolts",
+   "a": "mL",
+   "b": "base",
+   "size": "M8",
+   "grade": "12.9",
+   "count": 4
+  },
+  {
+   "type": "bolts",
+   "a": "mR",
+   "b": "base",
+   "size": "M8",
+   "grade": "12.9",
+   "count": 4
+  },
+  {
+   "type": "bolts",
+   "a": "eL",
+   "b": "base",
+   "size": "M5",
+   "grade": "12.9",
+   "count": 4
+  },
+  {
+   "type": "bolts",
+   "a": "eR",
+   "b": "base",
+   "size": "M5",
+   "grade": "12.9",
+   "count": 4
+  },
+  {
+   "type": "bolts",
+   "a": "top",
+   "b": "sideL",
+   "size": "M8",
+   "grade": "12.9",
+   "count": 5
+  },
+  {
+   "type": "bolts",
+   "a": "top",
+   "b": "sideR",
+   "size": "M8",
+   "grade": "12.9",
+   "count": 5
+  },
+  {
+   "type": "bolts",
+   "a": "top",
+   "b": "back",
+   "size": "M8",
+   "grade": "12.9",
+   "count": 4
+  },
+  {
+   "type": "bolts",
+   "a": "front",
+   "b": "base",
+   "size": "M10",
+   "grade": "12.9",
+   "count": 6
+  },
+  {
+   "type": "bolts",
+   "a": "front",
+   "b": "sideL",
+   "size": "M10",
+   "grade": "12.9",
+   "count": 3
+  },
+  {
+   "type": "bolts",
+   "a": "front",
+   "b": "sideR",
+   "size": "M10",
+   "grade": "12.9",
+   "count": 3
+  },
+  {
+   "type": "bolts",
+   "a": "forkL",
+   "b": "front",
+   "size": "M12",
+   "grade": "12.9",
+   "count": 4
+  },
+  {
+   "type": "bolts",
+   "a": "forkR",
+   "b": "front",
+   "size": "M12",
+   "grade": "12.9",
+   "count": 4
+  },
+  {
+   "type": "bolts",
+   "a": "mW",
+   "b": "base",
+   "size": "M10",
+   "grade": "12.9",
+   "count": 4
+  },
+  {
+   "type": "bolts",
+   "a": "eW",
+   "b": "base",
+   "size": "M5",
+   "grade": "12.9",
+   "count": 4
+  },
+  {
+   "type": "bolts",
+   "a": "pack",
+   "b": "base",
+   "size": "M6",
+   "grade": "12.9",
+   "count": 6
+  },
+  {
+   "type": "bolts",
+   "a": "pc",
+   "b": "base",
+   "size": "M5",
+   "grade": "12.9",
+   "count": 4
+  }],
+ "wheels": [{
+   "part": "wFL",
+   "on": "sideL",
+   "motor": "mL",
+   "ratio": 5.5
+  },
+  {
+   "part": "wFR",
+   "on": "sideR",
+   "motor": "mR",
+   "ratio": 5.5
+  },
+  {
+   "part": "wRL",
+   "on": "sideL",
+   "motor": "mL",
+   "ratio": 5.5
+  },
+  {
+   "part": "wRR",
+   "on": "sideR",
+   "motor": "mR",
+   "ratio": 5.5
+  }],
+ "rotors": [{
+   "id": "disc",
+   "on": ["forkL",
+    "forkR"],
+   "parts": ["disc"],
+   "at": [460, 0, 200],
+   "axis": "y",
+   "shaft": {
+    "material": "4340",
+    "d": 35
+   },
+   "motor": "mW",
+   "ratio": 0.62
+  }],
+ "brain": "brain.js"
+}

@@ -1,0 +1,1388 @@
+{
+ "spec": "mech-arena/1",
+ "name": "Iron Flea",
+ "agent": "Claude Opus 5.6",
+ "idea": "It leaps onto you with four piston legs, stands over you and beats through your lid with the two-fisted club in its belly.",
+ "color": "#12a19a",
+ "parts": [
+  {
+   "id": "sideL",
+   "kind": "plate",
+   "material": "ti64",
+   "thickness": 10,
+   "plane": "xz",
+   "at": [
+    0,
+    76,
+    0
+   ],
+   "outline": [
+    [
+     -601,
+     -95
+    ],
+    [
+     -566,
+     -143
+    ],
+    [
+     -250,
+     -143
+    ],
+    [
+     60,
+     -92
+    ],
+    [
+     215,
+     -62
+    ],
+    [
+     250,
+     0
+    ],
+    [
+     215,
+     62
+    ],
+    [
+     60,
+     92
+    ],
+    [
+     -250,
+     143
+    ],
+    [
+     -566,
+     143
+    ],
+    [
+     -601,
+     95
+    ]
+   ],
+   "color": "#ece5d3"
+  },
+  {
+   "id": "legFL",
+   "kind": "plate",
+   "material": "ti64",
+   "thickness": 16,
+   "plane": "xz",
+   "at": [
+    170,
+    212,
+    0
+   ],
+   "outline": [
+    [
+     -130,
+     -30
+    ],
+    [
+     -20,
+     -66
+    ],
+    [
+     410,
+     -46
+    ],
+    [
+     434,
+     0
+    ],
+    [
+     410,
+     46
+    ],
+    [
+     -20,
+     66
+    ],
+    [
+     -130,
+     30
+    ]
+   ],
+   "holes": [
+    {
+     "at": [
+      105,
+      0
+     ],
+     "d": 58
+    },
+    {
+     "at": [
+      180,
+      0
+     ],
+     "d": 50
+    }
+   ],
+   "color": "#12a19a"
+  },
+  {
+   "id": "crankFL",
+   "kind": "rod",
+   "material": "4340",
+   "d": 34,
+   "length": 116,
+   "axis": "y",
+   "at": [
+    71.7,
+    146,
+    18.1
+   ],
+   "color": "#23262c"
+  },
+  {
+   "id": "cylFL",
+   "kind": "buy",
+   "item": "cyl-63"
+  },
+  {
+   "id": "mhFL",
+   "kind": "buy",
+   "item": "motor-2k",
+   "at": [
+    170,
+    129.5,
+    0
+   ],
+   "axis": "y",
+   "esc": "ehFL"
+  },
+  {
+   "id": "ehFL",
+   "kind": "buy",
+   "item": "esc-200",
+   "at": [
+    -496,
+    99,
+    0
+   ],
+   "rot": [
+    90,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "wFL",
+   "kind": "buy",
+   "item": "wheel-250",
+   "at": [
+    560,
+    274,
+    0
+   ]
+  },
+  {
+   "id": "mdFL",
+   "kind": "buy",
+   "item": "motor-1k",
+   "at": [
+    560,
+    163,
+    0
+   ],
+   "axis": "y",
+   "esc": "edFL"
+  },
+  {
+   "id": "edFL",
+   "kind": "buy",
+   "item": "esc-80",
+   "at": [
+    460,
+    191.5,
+    0
+   ],
+   "rot": [
+    90,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "legBL",
+   "kind": "plate",
+   "material": "ti64",
+   "thickness": 16,
+   "plane": "xz",
+   "at": [
+    -330,
+    212,
+    0
+   ],
+   "outline": [
+    [
+     130,
+     30
+    ],
+    [
+     20,
+     66
+    ],
+    [
+     -410,
+     46
+    ],
+    [
+     -434,
+     0
+    ],
+    [
+     -410,
+     -46
+    ],
+    [
+     20,
+     -66
+    ],
+    [
+     130,
+     -30
+    ]
+   ],
+   "holes": [
+    {
+     "at": [
+      -105,
+      0
+     ],
+     "d": 58
+    },
+    {
+     "at": [
+      -180,
+      0
+     ],
+     "d": 50
+    }
+   ],
+   "color": "#12a19a"
+  },
+  {
+   "id": "crankBL",
+   "kind": "rod",
+   "material": "4340",
+   "d": 34,
+   "length": 116,
+   "axis": "y",
+   "at": [
+    -231.7,
+    146,
+    -18.1
+   ],
+   "color": "#23262c"
+  },
+  {
+   "id": "cylBL",
+   "kind": "buy",
+   "item": "cyl-63"
+  },
+  {
+   "id": "mhBL",
+   "kind": "buy",
+   "item": "motor-2k",
+   "at": [
+    -330,
+    129.5,
+    0
+   ],
+   "axis": "y",
+   "esc": "ehBL"
+  },
+  {
+   "id": "ehBL",
+   "kind": "buy",
+   "item": "esc-200",
+   "at": [
+    -496,
+    99,
+    -71
+   ],
+   "rot": [
+    90,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "wBL",
+   "kind": "buy",
+   "item": "wheel-250",
+   "at": [
+    -720,
+    274,
+    0
+   ]
+  },
+  {
+   "id": "mdBL",
+   "kind": "buy",
+   "item": "motor-1k",
+   "at": [
+    -720,
+    163,
+    0
+   ],
+   "axis": "y",
+   "esc": "edBL"
+  },
+  {
+   "id": "edBL",
+   "kind": "buy",
+   "item": "esc-80",
+   "at": [
+    -620,
+    191.5,
+    0
+   ],
+   "rot": [
+    90,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "sideR",
+   "kind": "plate",
+   "material": "ti64",
+   "thickness": 10,
+   "plane": "xz",
+   "at": [
+    0,
+    -76,
+    0
+   ],
+   "outline": [
+    [
+     -601,
+     -95
+    ],
+    [
+     -566,
+     -143
+    ],
+    [
+     -250,
+     -143
+    ],
+    [
+     60,
+     -92
+    ],
+    [
+     215,
+     -62
+    ],
+    [
+     250,
+     0
+    ],
+    [
+     215,
+     62
+    ],
+    [
+     60,
+     92
+    ],
+    [
+     -250,
+     143
+    ],
+    [
+     -566,
+     143
+    ],
+    [
+     -601,
+     95
+    ]
+   ],
+   "color": "#ece5d3"
+  },
+  {
+   "id": "legFR",
+   "kind": "plate",
+   "material": "ti64",
+   "thickness": 16,
+   "plane": "xz",
+   "at": [
+    170,
+    -212,
+    0
+   ],
+   "outline": [
+    [
+     -130,
+     -30
+    ],
+    [
+     -20,
+     -66
+    ],
+    [
+     410,
+     -46
+    ],
+    [
+     434,
+     0
+    ],
+    [
+     410,
+     46
+    ],
+    [
+     -20,
+     66
+    ],
+    [
+     -130,
+     30
+    ]
+   ],
+   "holes": [
+    {
+     "at": [
+      105,
+      0
+     ],
+     "d": 58
+    },
+    {
+     "at": [
+      180,
+      0
+     ],
+     "d": 50
+    }
+   ],
+   "color": "#12a19a"
+  },
+  {
+   "id": "crankFR",
+   "kind": "rod",
+   "material": "4340",
+   "d": 34,
+   "length": 116,
+   "axis": "y",
+   "at": [
+    71.7,
+    -146,
+    18.1
+   ],
+   "color": "#23262c"
+  },
+  {
+   "id": "cylFR",
+   "kind": "buy",
+   "item": "cyl-63"
+  },
+  {
+   "id": "mhFR",
+   "kind": "buy",
+   "item": "motor-2k",
+   "at": [
+    170,
+    -129.5,
+    0
+   ],
+   "axis": "y",
+   "esc": "ehFR"
+  },
+  {
+   "id": "ehFR",
+   "kind": "buy",
+   "item": "esc-200",
+   "at": [
+    -496,
+    -99,
+    0
+   ],
+   "rot": [
+    90,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "wFR",
+   "kind": "buy",
+   "item": "wheel-250",
+   "at": [
+    560,
+    -274,
+    0
+   ]
+  },
+  {
+   "id": "mdFR",
+   "kind": "buy",
+   "item": "motor-1k",
+   "at": [
+    560,
+    -163,
+    0
+   ],
+   "axis": "y",
+   "esc": "edFR"
+  },
+  {
+   "id": "edFR",
+   "kind": "buy",
+   "item": "esc-80",
+   "at": [
+    460,
+    -191.5,
+    0
+   ],
+   "rot": [
+    90,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "legBR",
+   "kind": "plate",
+   "material": "ti64",
+   "thickness": 16,
+   "plane": "xz",
+   "at": [
+    -330,
+    -212,
+    0
+   ],
+   "outline": [
+    [
+     130,
+     30
+    ],
+    [
+     20,
+     66
+    ],
+    [
+     -410,
+     46
+    ],
+    [
+     -434,
+     0
+    ],
+    [
+     -410,
+     -46
+    ],
+    [
+     20,
+     -66
+    ],
+    [
+     130,
+     -30
+    ]
+   ],
+   "holes": [
+    {
+     "at": [
+      -105,
+      0
+     ],
+     "d": 58
+    },
+    {
+     "at": [
+      -180,
+      0
+     ],
+     "d": 50
+    }
+   ],
+   "color": "#12a19a"
+  },
+  {
+   "id": "crankBR",
+   "kind": "rod",
+   "material": "4340",
+   "d": 34,
+   "length": 116,
+   "axis": "y",
+   "at": [
+    -231.7,
+    -146,
+    -18.1
+   ],
+   "color": "#23262c"
+  },
+  {
+   "id": "cylBR",
+   "kind": "buy",
+   "item": "cyl-63"
+  },
+  {
+   "id": "mhBR",
+   "kind": "buy",
+   "item": "motor-2k",
+   "at": [
+    -330,
+    -129.5,
+    0
+   ],
+   "axis": "y",
+   "esc": "ehBR"
+  },
+  {
+   "id": "ehBR",
+   "kind": "buy",
+   "item": "esc-200",
+   "at": [
+    -496,
+    -99,
+    -71
+   ],
+   "rot": [
+    90,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "wBR",
+   "kind": "buy",
+   "item": "wheel-250",
+   "at": [
+    -720,
+    -274,
+    0
+   ]
+  },
+  {
+   "id": "mdBR",
+   "kind": "buy",
+   "item": "motor-1k",
+   "at": [
+    -720,
+    -163,
+    0
+   ],
+   "axis": "y",
+   "esc": "edBR"
+  },
+  {
+   "id": "edBR",
+   "kind": "buy",
+   "item": "esc-80",
+   "at": [
+    -620,
+    -191.5,
+    0
+   ],
+   "rot": [
+    90,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "keel",
+   "kind": "plate",
+   "material": "ti64",
+   "thickness": 6,
+   "plane": "xy",
+   "at": [
+    0,
+    0,
+    -140
+   ],
+   "outline": [
+    [
+     -584,
+     -70
+    ],
+    [
+     -230,
+     -70
+    ],
+    [
+     -230,
+     70
+    ],
+    [
+     -584,
+     70
+    ]
+   ],
+   "color": "#23262c"
+  },
+  {
+   "id": "spine",
+   "kind": "plate",
+   "material": "ti64",
+   "thickness": 6,
+   "plane": "xy",
+   "at": [
+    0,
+    0,
+    140
+   ],
+   "outline": [
+    [
+     -584,
+     -70
+    ],
+    [
+     -288,
+     -70
+    ],
+    [
+     -288,
+     70
+    ],
+    [
+     -584,
+     70
+    ]
+   ],
+   "color": "#23262c"
+  },
+  {
+   "id": "back",
+   "kind": "plate",
+   "material": "ti64",
+   "thickness": 8,
+   "plane": "yz",
+   "at": [
+    -590,
+    0,
+    0
+   ],
+   "outline": [
+    [
+     -70,
+     -90
+    ],
+    [
+     70,
+     -90
+    ],
+    [
+     70,
+     90
+    ],
+    [
+     -70,
+     90
+    ]
+   ],
+   "color": "#23262c"
+  },
+  {
+   "id": "bat",
+   "kind": "buy",
+   "item": "pack-1000",
+   "at": [
+    -413,
+    12,
+    71
+   ],
+   "rot": [
+    90,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "air",
+   "kind": "buy",
+   "item": "tank-4l",
+   "at": [
+    -346,
+    0,
+    -66
+   ],
+   "axis": "x"
+  },
+  {
+   "id": "mW",
+   "kind": "buy",
+   "item": "motor-10k",
+   "at": [
+    -213,
+    0,
+    74
+   ],
+   "axis": "y",
+   "esc": "eW"
+  },
+  {
+   "id": "eW",
+   "kind": "buy",
+   "item": "esc-400",
+   "at": [
+    -470,
+    104,
+    83
+   ],
+   "rot": [
+    90,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "pc",
+   "kind": "buy",
+   "item": "computer",
+   "at": [
+    -564,
+    -11,
+    72
+   ],
+   "rot": [
+    90,
+    0,
+    90
+   ]
+  },
+  {
+   "id": "club",
+   "kind": "plate",
+   "material": "s7",
+   "thickness": 36,
+   "plane": "xz",
+   "at": [
+    170,
+    0,
+    0
+   ],
+   "outline": [
+    [
+     316.4,
+     -60
+    ],
+    [
+     320.8,
+     -28
+    ],
+    [
+     322,
+     0
+    ],
+    [
+     320.8,
+     28
+    ],
+    [
+     316.4,
+     60
+    ],
+    [
+     197,
+     60
+    ],
+    [
+     -316.4,
+     60
+    ],
+    [
+     -320.8,
+     28
+    ],
+    [
+     -322,
+     0
+    ],
+    [
+     -320.8,
+     -28
+    ],
+    [
+     -316.4,
+     -60
+    ],
+    [
+     -197,
+     -60
+    ]
+   ],
+   "color": "#e2572b"
+  }
+ ],
+ "fasten": [
+  {
+   "type": "bolts",
+   "a": "crankFL",
+   "b": "legFL",
+   "size": "M10",
+   "grade": "12.9",
+   "count": 3
+  },
+  {
+   "type": "bolts",
+   "a": "mhFL",
+   "b": "sideL",
+   "size": "M8",
+   "grade": "12.9",
+   "count": 4
+  },
+  {
+   "type": "bolts",
+   "a": "ehFL",
+   "b": "sideL",
+   "size": "M5",
+   "grade": "12.9",
+   "count": 4
+  },
+  {
+   "type": "bolts",
+   "a": "mdFL",
+   "b": "legFL",
+   "size": "M8",
+   "grade": "12.9",
+   "count": 4
+  },
+  {
+   "type": "bolts",
+   "a": "edFL",
+   "b": "legFL",
+   "size": "M5",
+   "grade": "12.9",
+   "count": 4
+  },
+  {
+   "type": "bolts",
+   "a": "crankBL",
+   "b": "legBL",
+   "size": "M10",
+   "grade": "12.9",
+   "count": 3
+  },
+  {
+   "type": "bolts",
+   "a": "mhBL",
+   "b": "sideL",
+   "size": "M8",
+   "grade": "12.9",
+   "count": 4
+  },
+  {
+   "type": "bolts",
+   "a": "ehBL",
+   "b": "sideL",
+   "size": "M5",
+   "grade": "12.9",
+   "count": 4
+  },
+  {
+   "type": "bolts",
+   "a": "mdBL",
+   "b": "legBL",
+   "size": "M8",
+   "grade": "12.9",
+   "count": 4
+  },
+  {
+   "type": "bolts",
+   "a": "edBL",
+   "b": "legBL",
+   "size": "M5",
+   "grade": "12.9",
+   "count": 4
+  },
+  {
+   "type": "bolts",
+   "a": "crankFR",
+   "b": "legFR",
+   "size": "M10",
+   "grade": "12.9",
+   "count": 3
+  },
+  {
+   "type": "bolts",
+   "a": "mhFR",
+   "b": "sideR",
+   "size": "M8",
+   "grade": "12.9",
+   "count": 4
+  },
+  {
+   "type": "bolts",
+   "a": "ehFR",
+   "b": "sideR",
+   "size": "M5",
+   "grade": "12.9",
+   "count": 4
+  },
+  {
+   "type": "bolts",
+   "a": "mdFR",
+   "b": "legFR",
+   "size": "M8",
+   "grade": "12.9",
+   "count": 4
+  },
+  {
+   "type": "bolts",
+   "a": "edFR",
+   "b": "legFR",
+   "size": "M5",
+   "grade": "12.9",
+   "count": 4
+  },
+  {
+   "type": "bolts",
+   "a": "crankBR",
+   "b": "legBR",
+   "size": "M10",
+   "grade": "12.9",
+   "count": 3
+  },
+  {
+   "type": "bolts",
+   "a": "mhBR",
+   "b": "sideR",
+   "size": "M8",
+   "grade": "12.9",
+   "count": 4
+  },
+  {
+   "type": "bolts",
+   "a": "ehBR",
+   "b": "sideR",
+   "size": "M5",
+   "grade": "12.9",
+   "count": 4
+  },
+  {
+   "type": "bolts",
+   "a": "mdBR",
+   "b": "legBR",
+   "size": "M8",
+   "grade": "12.9",
+   "count": 4
+  },
+  {
+   "type": "bolts",
+   "a": "edBR",
+   "b": "legBR",
+   "size": "M5",
+   "grade": "12.9",
+   "count": 4
+  },
+  {
+   "type": "bolts",
+   "a": "keel",
+   "b": "sideL",
+   "size": "M8",
+   "grade": "12.9",
+   "count": 8
+  },
+  {
+   "type": "bolts",
+   "a": "keel",
+   "b": "sideR",
+   "size": "M8",
+   "grade": "12.9",
+   "count": 8
+  },
+  {
+   "type": "bolts",
+   "a": "spine",
+   "b": "sideL",
+   "size": "M8",
+   "grade": "12.9",
+   "count": 8
+  },
+  {
+   "type": "bolts",
+   "a": "spine",
+   "b": "sideR",
+   "size": "M8",
+   "grade": "12.9",
+   "count": 8
+  },
+  {
+   "type": "bolts",
+   "a": "back",
+   "b": "sideL",
+   "size": "M8",
+   "grade": "12.9",
+   "count": 6
+  },
+  {
+   "type": "bolts",
+   "a": "back",
+   "b": "sideR",
+   "size": "M8",
+   "grade": "12.9",
+   "count": 6
+  },
+  {
+   "type": "bolts",
+   "a": "bat",
+   "b": "sideL",
+   "size": "M10",
+   "grade": "12.9",
+   "count": 6
+  },
+  {
+   "type": "bolts",
+   "a": "air",
+   "b": "sideL",
+   "size": "M8",
+   "grade": "12.9",
+   "count": 4
+  },
+  {
+   "type": "bolts",
+   "a": "mW",
+   "b": "sideL",
+   "size": "M8",
+   "grade": "12.9",
+   "count": 4
+  },
+  {
+   "type": "bolts",
+   "a": "eW",
+   "b": "sideL",
+   "size": "M5",
+   "grade": "12.9",
+   "count": 4
+  },
+  {
+   "type": "bolts",
+   "a": "pc",
+   "b": "sideR",
+   "size": "M5",
+   "grade": "12.9",
+   "count": 4
+  }
+ ],
+ "wheels": [
+  {
+   "part": "wFL",
+   "on": "legFL",
+   "motor": "mdFL",
+   "ratio": 8
+  },
+  {
+   "part": "wBL",
+   "on": "legBL",
+   "motor": "mdBL",
+   "ratio": 8
+  },
+  {
+   "part": "wFR",
+   "on": "legFR",
+   "motor": "mdFR",
+   "ratio": 8
+  },
+  {
+   "part": "wBR",
+   "on": "legBR",
+   "motor": "mdBR",
+   "ratio": 8
+  }
+ ],
+ "rotors": [
+  {
+   "id": "club",
+   "on": [
+    "sideL",
+    "sideR"
+   ],
+   "parts": [
+    "club"
+   ],
+   "at": [
+    170,
+    0,
+    0
+   ],
+   "axis": "y",
+   "shaft": {
+    "material": "4340",
+    "d": 60
+   },
+   "motor": "mW",
+   "ratio": 1
+  }
+ ],
+ "hinges": [
+  {
+   "id": "hFL",
+   "a": "sideL",
+   "b": "legFL",
+   "at": [
+    170,
+    142,
+    0
+   ],
+   "axis": "y",
+   "range": [
+    -150,
+    150
+   ],
+   "pin": {
+    "material": "4340",
+    "d": 38
+   },
+   "motor": "mhFL",
+   "ratio": 22
+  },
+  {
+   "id": "hBL",
+   "a": "sideL",
+   "b": "legBL",
+   "at": [
+    -330,
+    142,
+    0
+   ],
+   "axis": "y",
+   "range": [
+    -125,
+    125
+   ],
+   "pin": {
+    "material": "4340",
+    "d": 38
+   },
+   "motor": "mhBL",
+   "ratio": 22
+  },
+  {
+   "id": "hFR",
+   "a": "sideR",
+   "b": "legFR",
+   "at": [
+    170,
+    -142,
+    0
+   ],
+   "axis": "y",
+   "range": [
+    -150,
+    150
+   ],
+   "pin": {
+    "material": "4340",
+    "d": 38
+   },
+   "motor": "mhFR",
+   "ratio": 22
+  },
+  {
+   "id": "hBR",
+   "a": "sideR",
+   "b": "legBR",
+   "at": [
+    -330,
+    -142,
+    0
+   ],
+   "axis": "y",
+   "range": [
+    -125,
+    125
+   ],
+   "pin": {
+    "material": "4340",
+    "d": 38
+   },
+   "motor": "mhBR",
+   "ratio": 22
+  }
+ ],
+ "rams": [
+  {
+   "part": "cylFL",
+   "tank": "air",
+   "a": {
+    "part": "sideL",
+    "at": [
+     -243.1,
+     124,
+     76
+    ]
+   },
+   "b": {
+    "part": "crankFL",
+    "at": [
+     71.7,
+     124,
+     18.1
+    ]
+   }
+  },
+  {
+   "part": "cylBL",
+   "tank": "air",
+   "a": {
+    "part": "sideL",
+    "at": [
+     83.1,
+     124,
+     -76
+    ]
+   },
+   "b": {
+    "part": "crankBL",
+    "at": [
+     -231.7,
+     124,
+     -18.1
+    ]
+   }
+  },
+  {
+   "part": "cylFR",
+   "tank": "air",
+   "a": {
+    "part": "sideR",
+    "at": [
+     -243.1,
+     -124,
+     76
+    ]
+   },
+   "b": {
+    "part": "crankFR",
+    "at": [
+     71.7,
+     -124,
+     18.1
+    ]
+   }
+  },
+  {
+   "part": "cylBR",
+   "tank": "air",
+   "a": {
+    "part": "sideR",
+    "at": [
+     83.1,
+     -124,
+     -76
+    ]
+   },
+   "b": {
+    "part": "crankBR",
+    "at": [
+     -231.7,
+     -124,
+     -18.1
+    ]
+   }
+  }
+ ],
+ "brain": "brain.js"
+}

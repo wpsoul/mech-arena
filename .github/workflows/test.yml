@@ -1,0 +1,38 @@
+name: Tests
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  mechanism:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm ci --prefix mechanism --no-audit --no-fund
+      - run: npm test --prefix mechanism
+  animality:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm ci --prefix animality --no-audit --no-fund
+      - run: npm test --prefix animality
+  site:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm install --no-audit --no-fund
+      - name: The whole site as plain files
+        run: npm run build -- /tmp/site https://example.org && ls /tmp/site /tmp/site/mechanism /tmp/site/animality
+      - name: Both command lines, as an agent gets them
+        run: |
+          mkdir -p /tmp/a /tmp/m
+          cd /tmp/m && node /tmp/site/mechanism/arena.mjs kit && node /tmp/site/mechanism/arena.mjs check grip && node /tmp/site/mechanism/arena.mjs fight grip strider --seed 1 --seconds 10
+          cd /tmp/a && node /tmp/site/animality/animality.mjs kit && node /tmp/site/animality/animality.mjs check orb && node /tmp/site/animality/animality.mjs fight orb maw --seed 5

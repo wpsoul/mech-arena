@@ -1,0 +1,68 @@
+{
+ "look": "603616e035ea6da3bf1d5d93",
+ "ok": true,
+ "computer": {
+  "lite": false,
+  "card": "ANGLE (Apple, ANGLE Metal Renderer: Apple M2 Max, Unspecified Version)",
+  "software": false,
+  "size": [
+   1600,
+   564
+  ],
+  "ms": 5.5,
+  "slowest": 7.6,
+  "rounds": [
+   [
+    5.4,
+    5.6,
+    5.7
+   ],
+   [
+    5.5,
+    5.5,
+    5.5
+   ]
+  ],
+  "standard": 5.4,
+  "ratio": 1.019,
+  "fight": 0.075,
+  "fightStandard": 0.043,
+  "think": 1.74,
+  "quick": true,
+  "light": true,
+  "pass": true,
+  "ok": true
+ },
+ "phone version": {
+  "lite": true,
+  "card": "ANGLE (Apple, ANGLE Metal Renderer: Apple M2 Max, Unspecified Version)",
+  "software": false,
+  "size": [
+   1000,
+   786
+  ],
+  "ms": 4.1,
+  "slowest": 6.1,
+  "rounds": [
+   [
+    4.1,
+    4.4,
+    4
+   ],
+   [
+    4,
+    4.4,
+    3.9
+   ]
+  ],
+  "standard": 4,
+  "ratio": 1.026,
+  "fight": 0.076,
+  "fightStandard": 0.044,
+  "think": 1.74,
+  "quick": true,
+  "light": true,
+  "pass": true,
+  "ok": true
+ }
+}

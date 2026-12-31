@@ -1,0 +1,304 @@
+{
+ "fights": [
+  {
+   "a": "grip",
+   "b": "opus2",
+   "seed": 1,
+   "winner": "A",
+   "how": "knockout",
+   "t": 31,
+   "pa": "a24c30afa1dd",
+   "pb": "a0aa0bedf904"
+  },
+  {
+   "a": "grip",
+   "b": "strider",
+   "seed": 1,
+   "winner": "A",
+   "how": "judges",
+   "t": 48,
+   "pa": "a24c30afa1dd",
+   "pb": "75e44a9dba6b"
+  },
+  {
+   "a": "morph",
+   "b": "grip",
+   "seed": 2,
+   "winner": "B",
+   "how": "knockout",
+   "t": 121,
+   "pa": "87011d6cc081",
+   "pb": "a24c30afa1dd"
+  },
+  {
+   "a": "strider",
+   "b": "grip",
+   "seed": 2,
+   "winner": "A",
+   "how": "judges",
+   "t": 82,
+   "pa": "75e44a9dba6b",
+   "pb": "a24c30afa1dd"
+  },
+  {
+   "a": "grip",
+   "b": "morph",
+   "seed": 1,
+   "winner": "A",
+   "how": "judges",
+   "t": 180,
+   "pa": "a24c30afa1dd",
+   "pb": "87011d6cc081"
+  },
+  {
+   "a": "opus2",
+   "b": "grip",
+   "seed": 2,
+   "winner": "A",
+   "how": "judges",
+   "t": 106,
+   "pa": "a0aa0bedf904",
+   "pb": "a24c30afa1dd"
+  },
+  {
+   "a": "opus2",
+   "b": "morph",
+   "seed": 2,
+   "winner": "B",
+   "how": "knockout",
+   "t": 69,
+   "pa": "a0aa0bedf904",
+   "pb": "87011d6cc081"
+  },
+  {
+   "a": "turnstile",
+   "b": "grip",
+   "seed": 2,
+   "winner": "A",
+   "how": "knockout",
+   "t": 90,
+   "pa": "379639212f67",
+   "pb": "a24c30afa1dd"
+  },
+  {
+   "a": "strider",
+   "b": "morph",
+   "seed": 2,
+   "winner": "B",
+   "how": "judges",
+   "t": 74,
+   "pa": "75e44a9dba6b",
+   "pb": "87011d6cc081"
+  },
+  {
+   "a": "morph",
+   "b": "strider",
+   "seed": 1,
+   "winner": "A",
+   "how": "judges",
+   "t": 69,
+   "pa": "87011d6cc081",
+   "pb": "75e44a9dba6b"
+  },
+  {
+   "a": "whole",
+   "b": "morph",
+   "seed": 2,
+   "winner": "A",
+   "how": "knockout",
+   "t": 17,
+   "pa": "563f65bc1269",
+   "pb": "87011d6cc081"
+  },
+  {
+   "a": "morph",
+   "b": "whole",
+   "seed": 1,
+   "winner": "B",
+   "how": "knockout",
+   "t": 25,
+   "pa": "87011d6cc081",
+   "pb": "563f65bc1269"
+  },
+  {
+   "a": "morph",
+   "b": "opus2",
+   "seed": 1,
+   "winner": "B",
+   "how": "judges",
+   "t": 180,
+   "pa": "87011d6cc081",
+   "pb": "a0aa0bedf904"
+  },
+  {
+   "a": "grip",
+   "b": "whole",
+   "seed": 1,
+   "winner": "B",
+   "how": "judges",
+   "t": 180,
+   "pa": "a24c30afa1dd",
+   "pb": "563f65bc1269"
+  },
+  {
+   "a": "strider",
+   "b": "opus2",
+   "seed": 2,
+   "winner": "B",
+   "how": "judges",
+   "t": 75,
+   "pa": "75e44a9dba6b",
+   "pb": "a0aa0bedf904"
+  },
+  {
+   "a": "whole",
+   "b": "grip",
+   "seed": 2,
+   "winner": "A",
+   "how": "judges",
+   "t": 180,
+   "pa": "563f65bc1269",
+   "pb": "a24c30afa1dd"
+  },
+  {
+   "a": "opus2",
+   "b": "strider",
+   "seed": 1,
+   "winner": "A",
+   "how": "judges",
+   "t": 107,
+   "pa": "a0aa0bedf904",
+   "pb": "75e44a9dba6b"
+  },
+  {
+   "a": "turnstile",
+   "b": "morph",
+   "seed": 2,
+   "winner": "A",
+   "how": "judges",
+   "t": 158,
+   "pa": "379639212f67",
+   "pb": "87011d6cc081"
+  },
+  {
+   "a": "grip",
+   "b": "turnstile",
+   "seed": 1,
+   "winner": "B",
+   "how": "judges",
+   "t": 180,
+   "pa": "a24c30afa1dd",
+   "pb": "379639212f67"
+  },
+  {
+   "a": "strider",
+   "b": "turnstile",
+   "seed": 1,
+   "winner": "B",
+   "how": "knockout",
+   "t": 34,
+   "pa": "75e44a9dba6b",
+   "pb": "379639212f67"
+  },
+  {
+   "a": "opus2",
+   "b": "whole",
+   "seed": 1,
+   "winner": "B",
+   "how": "knockout",
+   "t": 122,
+   "pa": "a0aa0bedf904",
+   "pb": "563f65bc1269"
+  },
+  {
+   "a": "morph",
+   "b": "turnstile",
+   "seed": 1,
+   "winner": "B",
+   "how": "knockout",
+   "t": 178,
+   "pa": "87011d6cc081",
+   "pb": "379639212f67"
+  },
+  {
+   "a": "opus2",
+   "b": "turnstile",
+   "seed": 1,
+   "winner": "B",
+   "how": "knockout",
+   "t": 142,
+   "pa": "a0aa0bedf904",
+   "pb": "379639212f67"
+  },
+  {
+   "a": "whole",
+   "b": "opus2",
+   "seed": 2,
+   "winner": "A",
+   "how": "judges",
+   "t": 180,
+   "pa": "563f65bc1269",
+   "pb": "a0aa0bedf904"
+  },
+  {
+   "a": "whole",
+   "b": "strider",
+   "seed": 2,
+   "winner": "A",
+   "how": "judges",
+   "t": 85,
+   "pa": "563f65bc1269",
+   "pb": "75e44a9dba6b"
+  },
+  {
+   "a": "turnstile",
+   "b": "strider",
+   "seed": 2,
+   "winner": "A",
+   "how": "knockout",
+   "t": 58,
+   "pa": "379639212f67",
+   "pb": "75e44a9dba6b"
+  },
+  {
+   "a": "turnstile",
+   "b": "whole",
+   "seed": 1,
+   "winner": "A",
+   "how": "knockout",
+   "t": 77,
+   "pa": "379639212f67",
+   "pb": "563f65bc1269"
+  },
+  {
+   "a": "turnstile",
+   "b": "opus2",
+   "seed": 2,
+   "winner": "A",
+   "how": "judges",
+   "t": 181,
+   "pa": "379639212f67",
+   "pb": "a0aa0bedf904"
+  },
+  {
+   "a": "strider",
+   "b": "whole",
+   "seed": 1,
+   "winner": "B",
+   "how": "knockout",
+   "t": 172,
+   "pa": "75e44a9dba6b",
+   "pb": "563f65bc1269"
+  },
+  {
+   "a": "whole",
+   "b": "turnstile",
+   "seed": 2,
+   "winner": "B",
+   "how": "knockout",
+   "t": 120,
+   "pa": "563f65bc1269",
+   "pb": "379639212f67"
+  }
+ ]
+}
